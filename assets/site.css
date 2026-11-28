@@ -202,49 +202,89 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes graph-drift{from{transform:translate3d(-1.2%,.8%,0) scale(1.015)}to{transform:translate3d(1.3%,-1%,0) scale(1.035)}}
 @keyframes market-flow{to{stroke-dashoffset:-230}}
 
-/* ───────── Background symbols: a light themed layer over each product background ───────── */
-.bg-decor{position:absolute;inset:0;width:100%;height:100%;overflow:visible;direction:ltr;unicode-bidi:isolate;opacity:var(--decor-opacity,.5)}
-.bg-decor .d-line,.bg-decor .d-scribble{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.bg-decor .thin{stroke-width:1.4}
-.bg-decor .d-dot{fill:currentColor;stroke:none}
-.bg-decor text{fill:currentColor;stroke:none}
-.bg-decor .d-math{font:italic 400 28px/1 Georgia,"Times New Roman",serif;letter-spacing:.01em}
-.bg-decor .d-math.big{font-size:72px}
-.bg-decor .sup{font-size:.68em}
-.decor-float{transform-box:fill-box;transform-origin:center;animation:decor-float 12s ease-in-out infinite alternate}
-.decor-float.slow{animation-duration:17s;animation-delay:-5s}
-@keyframes decor-float{from{transform:translateY(-5px) rotate(-.6deg)}to{transform:translateY(6px) rotate(.6deg)}}
+/* ───────── Background illustrations: a light, hand-drawn layer over each product background ───────── */
+.bg-decor{position:absolute;inset:0;width:100%;height:100%;overflow:visible;direction:ltr;unicode-bidi:isolate;opacity:var(--decor-opacity,.6)}
+.bg-decor *{stroke-linecap:round;stroke-linejoin:round}
+.bg-decor .ink{fill:none;stroke:var(--d-ink);stroke-width:2.2}
+.bg-decor .thin{stroke-width:1.5}
+.bg-decor .wash{fill:var(--d-wash);stroke:none}
+.bg-decor .shine{fill:none;stroke:#fff;stroke-width:3;opacity:.75}
+.bg-decor .hand{fill:var(--d-ink);font:italic 400 28px/1 Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.bg-decor .sup{font-size:.66em}
+.float-a,.float-b{transform-box:fill-box;transform-origin:center;animation:float-a 9s ease-in-out infinite}
+.float-b{animation-name:float-b;animation-duration:12s}
+.delay-1{animation-delay:-3s}
+.delay-2{animation-delay:-6.5s}
+@keyframes float-a{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(3px,-11px) rotate(1.4deg)}}
+@keyframes float-b{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-4px,9px) rotate(-1.6deg)}}
 
-/* RONNY: contour domes, streams, trig point, viewpoint, antiquities, roads with route numbers, trail blaze */
-.ronny-decor{--decor-opacity:.62;color:#4b6a55}
-.ronny-decor .d-contour{color:#a38a5e}
-.ronny-decor .d-contour use{fill:none;stroke:currentColor;stroke-width:1.6;vector-effect:non-scaling-stroke}
-.ronny-decor .d-contour text,.ronny-decor .d-symbol text{font:600 15px/1 var(--hub-font);letter-spacing:.02em}
-.ronny-decor .d-contour .d-symbol{color:#4b6a55}
-.ronny-decor .d-north{font-weight:800!important;font-size:17px!important}
-.ronny-decor .d-stream path{fill:none;stroke:#6f9fb5;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:18 7 3 7;opacity:.85}
-.ronny-decor .road-casing{fill:none;stroke:#b69a6a;stroke-width:9;stroke-linecap:round;opacity:.55}
-.ronny-decor .road-core{fill:none;stroke:#f6f0e5;stroke-width:4.5;stroke-linecap:round}
-.ronny-decor .d-shield rect{fill:#4b6a55;stroke:#f6f0e5;stroke-width:2.5}
-.ronny-decor .d-shield text{fill:#f6f0e5;font:800 17px/1 var(--hub-font)}
-.ronny-decor .blaze-frame{fill:#fbf8f1;stroke:#7c7466;stroke-width:1.6}
-.ronny-decor .blaze-mark{fill:#b9675a}
+/* RONNY: coloured hills, a stream, binoculars, a broken column, roads and road signs, a trail mark on a rock */
+.ronny-decor{--decor-opacity:.78;--d-ink:#3e5146;--d-wash:rgba(71,110,86,.12)}
+.ronny-decor .hyp use{stroke:#a38a5e;stroke-width:1.3;vector-effect:non-scaling-stroke}
+.ronny-decor .h1{fill:#ece4c8}.ronny-decor .h2{fill:#dfe0bd}.ronny-decor .h3{fill:#cbd5a8}.ronny-decor .h4{fill:#b5c793}.ronny-decor .h5{fill:#a0b980}
+.ronny-decor .ink-dot{fill:var(--d-ink)}
+.ronny-decor .trig{fill:#fbf8f1;stroke:var(--d-ink);stroke-width:2}
+.ronny-decor .map-label{fill:#7d6a47;font:700 15px/1 var(--hub-font)}
+.ronny-decor .d-stream path{fill:none;stroke:#9fc9dc;stroke-width:8;opacity:.75}
+.ronny-decor .road-casing{fill:none;stroke:#c8ab78;stroke-width:10;opacity:.6}
+.ronny-decor .road-core{fill:none;stroke:#faf5ea;stroke-width:5}
+.ronny-decor .ray{fill:none;stroke:#c99a3e;stroke-width:2.4}
+.ronny-decor .bino{fill:#6e8b76;stroke:var(--d-ink);stroke-width:2.2}
+.ronny-decor .bino-dark{fill:#3e5146;stroke:var(--d-ink);stroke-width:2}
+.ronny-decor .lens{fill:#cfe6ef;stroke:var(--d-ink);stroke-width:2.2}
+.ronny-decor .stone{fill:#f0e6d0;stroke:var(--d-ink);stroke-width:2}
+.ronny-decor .stone-dark{fill:#ddcfae;stroke:var(--d-ink);stroke-width:2}
+.ronny-decor .grass{fill:none;stroke:#6f9a6a;stroke-width:2}
+.ronny-decor .post{fill:none;stroke:#6b6457;stroke-width:3.5}
+.ronny-decor .sign{fill:#3f7d5a;stroke:var(--d-ink);stroke-width:2}
+.ronny-decor .sign-inner{fill:none;stroke:#f6f0e5;stroke-width:1.8}
+.ronny-decor .sign-text{fill:#fbf8f1;font:800 17px/1 var(--hub-font)}
+.ronny-decor .rock{fill:#dcd4c3;stroke:#6f675a;stroke-width:2}
+.ronny-decor .blaze-white{fill:#fbf8f1}
+.ronny-decor .blaze-red{fill:#c0574a}
 
-/* Tali: notes with scribbled text, a checklist, linked notes, logic, a thought bubble */
-.tali-decor{--decor-opacity:.5;color:#3a7aa3}
-.tali-decor .d-card{fill:rgba(255,255,255,.55);stroke:currentColor;stroke-width:2}
-.tali-decor .d-scribble{stroke-width:1.8;opacity:.8}
-.tali-decor .d-node{fill:#f5f6f4;stroke:currentColor;stroke-width:2.2}
+/* Tali: a sticky note, a clipboard checklist, linked notes, logic, a thought bubble with a bulb, a pencil */
+.tali-decor{--decor-opacity:.7;--d-ink:#2f5d7a;--d-wash:rgba(58,122,163,.13)}
+.tali-decor .scribble{fill:none;stroke:#3a7aa3;stroke-width:1.9}
+.tali-decor .scribble.loose{stroke-width:2.2;opacity:.8}
+.tali-decor .sticky{fill:#fdf1ae;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .sticky-fold{fill:#f0dd88;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .tape{fill:rgba(160,205,230,.7)}
+.tali-decor .board{fill:#e8d5b5;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .paper{fill:#fffdf8;stroke:var(--d-ink);stroke-width:1.6}
+.tali-decor .clip{fill:#9db4c4;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .clip-hole{fill:#e8d5b5;stroke:var(--d-ink);stroke-width:1.5}
+.tali-decor .box{fill:#fff;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .tick{fill:none;stroke:#3d9a6e;stroke-width:2.8}
+.tali-decor .link{fill:none;stroke:var(--d-ink);stroke-width:2.6;stroke-dasharray:1 6}
+.tali-decor .node{stroke:var(--d-ink);stroke-width:2}
+.tali-decor .n1{fill:#bfe0f3}.tali-decor .n2{fill:#fde7a8}.tali-decor .n3{fill:#ddd0f3}.tali-decor .n4{fill:#c9ead7}.tali-decor .n5{fill:#f7cdc4}
+.tali-decor .diamond{fill:#e3dbf5;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .cloud{fill:#fff;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .bulb{fill:#fde49a;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .pencil{fill:#f6c76b;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .ferrule{fill:#c9ced3;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .eraser{fill:#f3a7a7;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .wood{fill:#f3dfba;stroke:var(--d-ink);stroke-width:2}
+.tali-decor .lead{fill:var(--d-ink)}
 
-/* A·NAV: formulas, coins, candles */
-.anav-decor{--decor-opacity:.42;color:#5e4a3a}
-.anav-decor .d-coin{fill:#f3eee5;stroke:#865d42;stroke-width:2.2}
-.anav-decor .d-cur{font:700 34px/1 var(--hub-font);fill:#865d42}
-.anav-decor .d-candles .up{fill:#59634d}
-.anav-decor .d-candles .down{fill:#f3eee5;stroke:#865d42;stroke-width:2}
-.anav-decor .d-candles .d-line{stroke:#5e4a3a;stroke-width:1.6}
+/* A·NAV: a pinned formula, a handwritten formula, gold coins, a coin stack, a chart card, a calculator */
+.anav-decor{--decor-opacity:.72;--d-ink:#4a3b2e;--d-wash:rgba(134,93,66,.13)}
+.anav-decor .hand{fill:#5e4a3a}
+.anav-decor .slip{fill:#fffaf0;stroke:var(--d-ink);stroke-width:2}
+.anav-decor .pin{fill:#c0574a;stroke:var(--d-ink);stroke-width:1.6}
+.anav-decor .coin{fill:#ecc978;stroke:#a87f34;stroke-width:2.4}
+.anav-decor .coin-ring{fill:none;stroke:#b8903f;stroke-width:1.6}
+.anav-decor .cur{fill:#7a5a22;font:700 34px/1 var(--hub-font)}
+.anav-decor .up{fill:#6f8a5e;stroke:var(--d-ink);stroke-width:1.4}
+.anav-decor .down{fill:#e9b3a1;stroke:var(--d-ink);stroke-width:1.4}
+.anav-decor .calc{fill:#3b3832;stroke:var(--d-ink);stroke-width:2}
+.anav-decor .screen{fill:#cfd8c4}
+.anav-decor .screen-text{fill:#2d3a28;font:600 14px/1 ui-monospace,Consolas,monospace}
+.anav-decor .key{fill:#f3eee5}
+.anav-decor .key.accent{fill:#e0a458}
 
-@media(max-width:620px){.bg-decor{opacity:calc(var(--decor-opacity,.5) * .7)}}
+@media(max-width:620px){.bg-decor{opacity:calc(var(--decor-opacity,.6) * .7)}}
 
 /* ───────── Desktop vs phone ─────────
    Desktop: TALI is a Windows download, RONNY and A·NAV are links to their sites.
