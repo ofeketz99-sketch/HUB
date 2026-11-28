@@ -219,7 +219,22 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes float-b{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-3px,7px) rotate(-1.6deg)}}
 
 /* RONNY: coloured hills, a stream, binoculars, a broken column, roads and road signs, a trail mark on a rock */
-.ronny-decor{--decor-opacity:.5;--d-ink:#3e5146;--d-wash:rgba(71,110,86,.12)}
+.ronny-decor.topo .c{fill:none;stroke:#ad9466;stroke-width:1.1;opacity:.5}
+.ronny-decor.topo .ci{stroke-width:1.9;opacity:.62}
+.ronny-decor.topo .t{fill:#c6d3a6;opacity:.16}
+.ronny-decor.topo .streams path{fill:none;stroke:#8fbfd4;stroke-width:3;opacity:.85}
+.ronny-decor.topo .lake{fill:#d4e8ef;stroke:#8fbfd4;stroke-width:2}
+.ronny-decor.topo .lake-ripple{fill:none;stroke:#a9cfdf;stroke-width:1.6}
+.ronny-decor.topo .peak path{fill:#fbf8f1;stroke:#5d6f60;stroke-width:1.8}
+.ronny-decor.topo .peak text{fill:#8a7550;font:600 13px/1 var(--hub-font)}
+.ronny-decor.topo .tree{fill:#b5c99a;stroke:#7d9670;stroke-width:1.6}
+.ronny-decor.topo .tree-trunk{fill:none;stroke:#8a7a5e;stroke-width:2}
+.ronny-decor.topo .viewpoint circle{fill:#5d6f60}
+.ronny-decor.topo .viewpoint path{fill:none;stroke:#c99a3e;stroke-width:2}
+.ronny-decor.topo .ruin circle{fill:#8a7550}
+.ronny-decor.topo .road-casing{opacity:.45}
+.ronny-decor .sign-text.small{font-size:13px}
+.ronny-decor{--decor-opacity:.85;--d-ink:#3e5146;--d-wash:rgba(71,110,86,.12)}
 .ronny-decor .hyp use{stroke:#a38a5e;stroke-width:1.3;vector-effect:non-scaling-stroke}
 .ronny-decor .h1{fill:#ece4c8}.ronny-decor .h2{fill:#dfe0bd}.ronny-decor .h3{fill:#cbd5a8}.ronny-decor .h4{fill:#b5c793}.ronny-decor .h5{fill:#a0b980}
 .ronny-decor .ink-dot{fill:var(--d-ink)}
@@ -243,30 +258,17 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .ronny-decor .blaze-white{fill:#fbf8f1}
 .ronny-decor .blaze-red{fill:#c0574a}
 
-/* Tali: a sticky note, a clipboard checklist, linked notes, logic, a thought bubble with a bulb, a pencil */
-.tali-decor{--decor-opacity:.45;--d-ink:#2f5d7a;--d-wash:rgba(58,122,163,.13)}
-.tali-decor .scribble{fill:none;stroke:#3a7aa3;stroke-width:1.9}
-.tali-decor .scribble.loose{stroke-width:2.2;opacity:.8}
-.tali-decor .sticky{fill:#fdf1ae;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .sticky-fold{fill:#f0dd88;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .tape{fill:rgba(160,205,230,.7)}
-.tali-decor .board{fill:#e8d5b5;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .paper{fill:#fffdf8;stroke:var(--d-ink);stroke-width:1.6}
-.tali-decor .clip{fill:#9db4c4;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .clip-hole{fill:#e8d5b5;stroke:var(--d-ink);stroke-width:1.5}
-.tali-decor .box{fill:#fff;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .tick{fill:none;stroke:#3d9a6e;stroke-width:2.8}
-.tali-decor .link{fill:none;stroke:var(--d-ink);stroke-width:2.6;stroke-dasharray:1 6}
-.tali-decor .node{stroke:var(--d-ink);stroke-width:2}
-.tali-decor .n1{fill:#bfe0f3}.tali-decor .n2{fill:#fde7a8}.tali-decor .n3{fill:#ddd0f3}.tali-decor .n4{fill:#c9ead7}.tali-decor .n5{fill:#f7cdc4}
-.tali-decor .diamond{fill:#e3dbf5;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .cloud{fill:#fff;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .bulb{fill:#fde49a;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .pencil{fill:#f6c76b;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .ferrule{fill:#c9ced3;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .eraser{fill:#f3a7a7;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .wood{fill:#f3dfba;stroke:var(--d-ink);stroke-width:2}
-.tali-decor .lead{fill:var(--d-ink)}
+/* Tali: a note, a checklist card, linked notes and a small logic flow, in one calm blue */
+.tali-decor{--decor-opacity:.42;--d-ink:#3f6f8e;--d-wash:rgba(58,122,163,.08)}
+.tali-decor .scribble{fill:none;stroke:#5b8fb1;stroke-width:1.8}
+.tali-decor .sticky{fill:#fbf7e4;stroke:var(--d-ink);stroke-width:1.8}
+.tali-decor .sticky-fold{fill:#efe8c8;stroke:var(--d-ink);stroke-width:1.8}
+.tali-decor .paper{fill:#fdfefe;stroke:var(--d-ink);stroke-width:1.8}
+.tali-decor .box{fill:#fff;stroke:var(--d-ink);stroke-width:1.8}
+.tali-decor .tick{fill:none;stroke:#3a7aa3;stroke-width:2.4}
+.tali-decor .link{fill:none;stroke:var(--d-ink);stroke-width:2.4;stroke-dasharray:1 6}
+.tali-decor .node{fill:#e3f0f8;stroke:var(--d-ink);stroke-width:1.8}
+.tali-decor .diamond{fill:#eaf2f8;stroke:var(--d-ink);stroke-width:1.8}
 
 /* A·NAV: a pinned formula, a handwritten formula, gold coins, a coin stack, a chart card, a calculator */
 .anav-decor{--decor-opacity:.46;--d-ink:#4a3b2e;--d-wash:rgba(134,93,66,.13)}
