@@ -215,11 +215,11 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .float-b{animation-name:float-b;animation-duration:12s}
 .delay-1{animation-delay:-3s}
 .delay-2{animation-delay:-6.5s}
-@keyframes float-a{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(3px,-11px) rotate(1.4deg)}}
-@keyframes float-b{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-4px,9px) rotate(-1.6deg)}}
+@keyframes float-a{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(2px,-8px) rotate(1.4deg)}}
+@keyframes float-b{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-3px,7px) rotate(-1.6deg)}}
 
 /* RONNY: coloured hills, a stream, binoculars, a broken column, roads and road signs, a trail mark on a rock */
-.ronny-decor{--decor-opacity:.78;--d-ink:#3e5146;--d-wash:rgba(71,110,86,.12)}
+.ronny-decor{--decor-opacity:.5;--d-ink:#3e5146;--d-wash:rgba(71,110,86,.12)}
 .ronny-decor .hyp use{stroke:#a38a5e;stroke-width:1.3;vector-effect:non-scaling-stroke}
 .ronny-decor .h1{fill:#ece4c8}.ronny-decor .h2{fill:#dfe0bd}.ronny-decor .h3{fill:#cbd5a8}.ronny-decor .h4{fill:#b5c793}.ronny-decor .h5{fill:#a0b980}
 .ronny-decor .ink-dot{fill:var(--d-ink)}
@@ -244,7 +244,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .ronny-decor .blaze-red{fill:#c0574a}
 
 /* Tali: a sticky note, a clipboard checklist, linked notes, logic, a thought bubble with a bulb, a pencil */
-.tali-decor{--decor-opacity:.7;--d-ink:#2f5d7a;--d-wash:rgba(58,122,163,.13)}
+.tali-decor{--decor-opacity:.45;--d-ink:#2f5d7a;--d-wash:rgba(58,122,163,.13)}
 .tali-decor .scribble{fill:none;stroke:#3a7aa3;stroke-width:1.9}
 .tali-decor .scribble.loose{stroke-width:2.2;opacity:.8}
 .tali-decor .sticky{fill:#fdf1ae;stroke:var(--d-ink);stroke-width:2}
@@ -269,7 +269,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .tali-decor .lead{fill:var(--d-ink)}
 
 /* A·NAV: a pinned formula, a handwritten formula, gold coins, a coin stack, a chart card, a calculator */
-.anav-decor{--decor-opacity:.72;--d-ink:#4a3b2e;--d-wash:rgba(134,93,66,.13)}
+.anav-decor{--decor-opacity:.46;--d-ink:#4a3b2e;--d-wash:rgba(134,93,66,.13)}
 .anav-decor .hand{fill:#5e4a3a}
 .anav-decor .slip{fill:#fffaf0;stroke:var(--d-ink);stroke-width:2}
 .anav-decor .pin{fill:#c0574a;stroke:var(--d-ink);stroke-width:1.6}
@@ -283,6 +283,14 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .anav-decor .screen-text{fill:#2d3a28;font:600 14px/1 ui-monospace,Consolas,monospace}
 .anav-decor .key{fill:#f3eee5}
 .anav-decor .key.accent{fill:#e0a458}
+.anav-decor .btc{fill:#f5b95a;stroke:#c4852a}
+.anav-decor .btc-ring{stroke:#d29638}
+.anav-decor .btc-b{fill:#fffaf0;font:800 30px/1 var(--hub-font)}
+.anav-decor .btc-bars{fill:none;stroke:#fffaf0;stroke-width:3}
+.anav-decor .eth{fill:#e6e8f2;stroke:#7d84a8}
+.anav-decor .eth-ring{stroke:#9aa0c0}
+.anav-decor .eth-top{fill:#7d84a8;stroke:#4f5579;stroke-width:1.4}
+.anav-decor .eth-bottom{fill:#5f6690;stroke:#4f5579;stroke-width:1.4}
 
 @media(max-width:620px){.bg-decor{opacity:calc(var(--decor-opacity,.6) * .7)}}
 
