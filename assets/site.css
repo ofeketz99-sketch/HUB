@@ -174,8 +174,8 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes waves-drift{from{transform:translate3d(-.8%,-.5%,0) scale(1.01)}to{transform:translate3d(1.2%,.8%,0) scale(1.035)}}
 
 .ronny-page{--paper:#f6f0e5;--ink:#344036;--muted:#7b786c;--accent:#66866d;--accent-strong:#436a52;--edge:#e5dac7;--card:rgba(255,250,242,.92);--heading:#3e5146;--body-ink:#515c52;--chip-bg:#e2e8db;--chip-ink:#436a52;--code-bg:#eee8da;--focus:rgba(71,112,90,.4);--name-dot:#9fbbc1;--button-border:#55745e;--button-bg:linear-gradient(150deg,#77927b,#55745e);--button-ink:#fffdf8;--button-shadow:0 14px 34px rgba(68,81,70,.2),inset 0 1px rgba(255,255,255,.18);--button-shadow-hover:0 22px 44px rgba(68,81,70,.28),inset 0 1px rgba(255,255,255,.2);--card-shadow:0 8px 26px rgba(68,56,36,.08)}
-.ronny-icon-wrap{padding:6px;border-radius:23%;background:linear-gradient(160deg,#4a5c4f,#34483d);box-shadow:0 12px 30px rgba(62,81,70,.18)}
-.ronny-icon-wrap img{border-radius:19%}
+.ronny-icon-wrap{padding:0;border-radius:23%;background:none;filter:drop-shadow(0 16px 26px rgba(62,81,70,.2))}
+.ronny-icon-wrap img{border-radius:22%}
 .ronny-map{background:#f6f0e5}
 .ronny-map svg:not(.bg-decor){position:absolute;width:110%;height:110%;inset:-5%;fill:none;stroke:#809181;stroke-width:2;opacity:.18}
 .ronny-map .route{stroke:#476e56;stroke-width:6;stroke-dasharray:18 16;opacity:.7;animation:route-flow 30s linear infinite}
@@ -183,9 +183,9 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes route-flow{to{stroke-dashoffset:-680}}
 
 .anav-page{--paper:#f3eee5;--ink:#282521;--muted:#7f786d;--accent:#865d42;--accent-strong:#6e4a33;--edge:#ddd5c9;--card:rgba(255,253,249,.92);--heading:#241f19;--body-ink:#4f4a42;--chip-bg:#efe0d2;--chip-ink:#865d42;--code-bg:#eae4db;--focus:rgba(134,93,66,.35);--name-dot:#241f19;--button-border:#252420;--button-bg:linear-gradient(135deg,#32312e,#171815);--button-ink:#fff9ed;--button-shadow:0 14px 34px rgba(40,37,33,.18),inset 0 1px rgba(255,255,255,.12);--button-shadow-hover:0 22px 44px rgba(40,37,33,.26),inset 0 1px rgba(255,255,255,.14);--card-shadow:0 8px 26px rgba(91,75,53,.07)}
-/* A·NAV identity, matched to the app: dark rounded monogram + "A·NAV" wordmark with a round raised dot. */
-.anav-icon{width:76%;height:76%;filter:drop-shadow(0 16px 26px rgba(21,18,15,.2))}
-.anav-monogram{display:grid;place-items:center;width:100%;height:100%;border-radius:30%;background:linear-gradient(135deg,#32312e,#171815);box-shadow:inset 0 1px rgba(255,255,255,.15);color:#fff9ed;font:800 calc(var(--hub-logo-size) * .38)/1 var(--hub-font);letter-spacing:0;padding-top:.04em}
+/* A·NAV identity: the same soft illustrated app icon used by the product site. */
+.anav-icon-wrap{padding:0;border-radius:23%;background:none;filter:drop-shadow(0 16px 26px rgba(21,18,15,.2))}
+.anav-icon-wrap img{border-radius:22%}
 .anav-wordmark{font-weight:800;letter-spacing:-.03em;color:#241f19}
 .brand-dot{display:inline-block;width:.24em;height:.24em;margin:0 .09em;border-radius:50%;background:currentColor;vertical-align:.24em}
 .product-name .brand-dot{color:#241f19}
