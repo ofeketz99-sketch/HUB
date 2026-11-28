@@ -28,7 +28,23 @@
       <a class="active" href="./" aria-current="page" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
     </nav>
   </header>
-  <div class="brand-background anav-graphs" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><g class="chart-grid"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g><path class="chart-area" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10 L1680 900 L-80 900 Z"/><path class="chart chart-linear" d="M-80 760 L1680 155"/><path class="chart chart-exponential" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10"/><path class="chart chart-market" d="M-80 575 L80 540 L180 590 L310 480 L430 510 L540 390 L650 450 L770 325 L880 355 L980 245 L1090 300 L1215 170 L1335 210 L1460 105 L1680 135"/><path class="chart chart-decline" d="M-80 205 C260 260 490 340 680 410 C900 490 1120 565 1680 740"/><g class="chart-points"><circle cx="310" cy="480" r="6"/><circle cx="650" cy="450" r="6"/><circle cx="980" cy="245" r="6"/><circle cx="1335" cy="210" r="6"/><circle cx="1460" cy="105" r="6"/></g></svg></div>
+  <div class="brand-background anav-graphs" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><g class="chart-grid"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g><path class="chart-area" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10 L1680 900 L-80 900 Z"/><path class="chart chart-linear" d="M-80 760 L1680 155"/><path class="chart chart-exponential" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10"/><path class="chart chart-market" d="M-80 575 L80 540 L180 590 L310 480 L430 510 L540 390 L650 450 L770 325 L880 355 L980 245 L1090 300 L1215 170 L1335 210 L1460 105 L1680 135"/><path class="chart chart-decline" d="M-80 205 C260 260 490 340 680 410 C900 490 1120 565 1680 740"/><g class="chart-points"><circle cx="310" cy="480" r="6"/><circle cx="650" cy="450" r="6"/><circle cx="980" cy="245" r="6"/><circle cx="1335" cy="210" r="6"/><circle cx="1460" cy="105" r="6"/></g></svg>
+    <svg class="bg-decor anav-decor" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <!-- formulas -->
+      <text class="d-math" x="345" y="215" text-anchor="middle">FV = PV · (1 + r)<tspan class="sup" dy="-12">n</tspan></text>
+      <text class="d-math" x="1190" y="112" text-anchor="middle">PMT = P · r ∕ (1 − (1 + r)<tspan class="sup" dy="-12">−n</tspan><tspan dy="12">)</tspan></text>
+      <text class="d-math" x="330" y="830" text-anchor="middle">CAGR = (FV ∕ PV)<tspan class="sup" dy="-12">1/n</tspan><tspan dy="12"> − 1</tspan></text>
+      <text class="d-math big" x="200" y="470" text-anchor="middle">%</text>
+      <text class="d-math" x="1480" y="470" text-anchor="middle">σ²</text>
+      <!-- coins -->
+      <g transform="translate(1360 300)"><g class="decor-float"><g transform="translate(44 32)"><circle class="d-coin" r="34"/><circle class="d-line thin" r="27"/><text class="d-cur" y="10" text-anchor="middle">$</text></g><circle class="d-coin" r="40"/><circle class="d-line thin" r="32"/><text class="d-cur" y="12" text-anchor="middle">₪</text></g></g>
+      <g transform="translate(300 665)"><g class="decor-float slow"><path class="d-coin" d="M-46 0 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><path class="d-coin" d="M-46 -14 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><path class="d-coin" d="M-46 -28 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><ellipse class="d-line thin" cy="-28" rx="34" ry="9"/></g></g>
+      <!-- stock candles -->
+      <g class="d-candles" transform="translate(1210 730)"><g class="decor-float"><path class="d-line" d="M0 -22 V30 M30 -8 V24 M60 -40 V6 M90 -34 V-4 M120 -66 V-14 M150 -60 V-30 M180 -96 V-40"/>
+        <rect class="up" x="-8" y="-10" width="16" height="30" rx="2"/><rect class="down" x="22" y="0" width="16" height="14" rx="2"/><rect class="up" x="52" y="-30" width="16" height="28" rx="2"/><rect class="down" x="82" y="-24" width="16" height="12" rx="2"/><rect class="up" x="112" y="-55" width="16" height="35" rx="2"/><rect class="down" x="142" y="-50" width="16" height="12" rx="2"/><rect class="up" x="172" y="-85" width="16" height="40" rx="2"/></g></g>
+      <!-- trend arrow -->
+      <path class="d-line" d="M540 130 L580 95 L600 112 L640 72 M622 72 H640 V90"/>
+    </svg></div>
 
   <main id="content" tabindex="-1">
     <section class="product-hero" aria-labelledby="site-title">

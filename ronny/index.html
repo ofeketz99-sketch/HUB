@@ -28,7 +28,32 @@
       <a href="../a-nav/" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
     </nav>
   </header>
-  <div class="brand-background ronny-map" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><path d="M-80 670 C220 470 345 575 590 415 S1010 170 1180 330 1440 610 1710 390"/><path d="M-50 745 C250 545 390 650 635 490 S1045 245 1220 405 1480 680 1740 465"/><path class="route" d="M90 650 C310 510 460 545 610 425 S900 265 1110 350 1340 540 1530 400"/><circle cx="92" cy="650" r="12"/><circle cx="1530" cy="400" r="12"/></svg></div>
+  <div class="brand-background ronny-map" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><path d="M-80 670 C220 470 345 575 590 415 S1010 170 1180 330 1440 610 1710 390"/><path d="M-50 745 C250 545 390 650 635 490 S1045 245 1220 405 1480 680 1740 465"/><path class="route" d="M90 650 C310 510 460 545 610 425 S900 265 1110 350 1340 540 1530 400"/><circle cx="92" cy="650" r="12"/><circle cx="1530" cy="400" r="12"/></svg>
+    <svg class="bg-decor ronny-decor" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs><path id="ronny-ring" d="M-90 -6 C-88 -52 -40 -78 8 -74 C60 -70 96 -38 92 6 C88 52 44 76 -4 72 C-56 68 -92 40 -90 -6Z"/></defs>
+      <!-- streams (wadi line) -->
+      <g class="d-stream"><path d="M150 0 C180 90 110 160 160 250 S240 380 190 470 S140 610 210 700 S280 820 250 900"/><path d="M190 470 C250 500 300 480 350 520 S430 560 470 540"/><path d="M1600 360 C1530 380 1505 430 1450 455 S1370 500 1385 560 S1430 640 1400 700"/></g>
+      <!-- topographic domes -->
+      <g class="d-contour" transform="translate(360 250)"><g class="decor-float"><use href="#ronny-ring"/><use href="#ronny-ring" transform="scale(.78) rotate(8)"/><use href="#ronny-ring" transform="scale(.56) rotate(-6)"/><use href="#ronny-ring" transform="scale(.34) rotate(12)"/><circle class="d-dot" r="3.5"/><text x="10" y="-8">412</text></g></g>
+      <g class="d-contour" transform="translate(1290 690) scale(1.3)"><g class="decor-float slow"><use href="#ronny-ring" transform="rotate(-14)"/><use href="#ronny-ring" transform="scale(.8) rotate(-4)"/><use href="#ronny-ring" transform="scale(.6) rotate(-18)"/><use href="#ronny-ring" transform="scale(.4) rotate(-8)"/><use href="#ronny-ring" transform="scale(.2) rotate(6)"/>
+        <g class="d-symbol"><path class="d-line" d="M0 -13 L11.5 7 H-11.5Z"/><circle class="d-dot" r="2.4"/><text x="16" y="-10">587</text></g></g></g>
+      <!-- trig point -->
+      <g class="d-symbol" transform="translate(560 120)"><path class="d-line" d="M0 -18 L16 10 H-16Z"/><circle class="d-dot" r="3"/></g>
+      <!-- viewpoint -->
+      <g class="d-symbol" transform="translate(1250 230)"><g class="decor-float"><circle class="d-dot" r="6"/><path class="d-line" d="M-12 -7 L-30 -17 M-7 -12 L-17 -30 M0 -14 V-34 M7 -12 L17 -30 M12 -7 L30 -17"/><path class="d-line thin" d="M-40 -2 A40 40 0 0 1 40 -2"/></g></g>
+      <!-- antiquities -->
+      <g class="d-symbol" transform="translate(500 640)"><circle class="d-dot" cx="0" cy="-11" r="5"/><circle class="d-dot" cx="-11" cy="8" r="5"/><circle class="d-dot" cx="11" cy="8" r="5"/></g>
+      <g class="d-symbol" transform="translate(255 590)"><g class="decor-float slow"><path class="d-line" d="M-20 34 H20 M-16 28 H16 M-11 28 V-8 M11 28 V-14 M-3 28 V-6 M4 28 V-11 M-11 -8 L-5 -15 L1 -8 L6 -13 L11 -14"/></g></g>
+      <!-- roads with route numbers -->
+      <g class="d-road"><path class="road-casing" d="M0 830 C140 800 260 835 400 812 S600 770 700 790"/><path class="road-core" d="M0 830 C140 800 260 835 400 812 S600 770 700 790"/></g>
+      <g class="d-road"><path class="road-casing" d="M1600 70 C1490 62 1420 108 1330 96 S1160 40 1070 0"/><path class="road-core" d="M1600 70 C1490 62 1420 108 1330 96 S1160 40 1070 0"/></g>
+      <g class="d-shield" transform="translate(300 818)"><rect x="-24" y="-15" width="48" height="30" rx="7"/><text y="7" text-anchor="middle">90</text></g>
+      <g class="d-shield" transform="translate(1420 86)"><rect x="-18" y="-15" width="36" height="30" rx="7"/><text y="7" text-anchor="middle">6</text></g>
+      <!-- trail blaze -->
+      <g class="d-blaze" transform="translate(1070 790) rotate(-4)"><rect class="blaze-frame" x="-14" y="-18" width="28" height="36" rx="3"/><rect class="blaze-mark" x="-14" y="-6" width="28" height="12"/></g>
+      <!-- north arrow -->
+      <g class="d-symbol" transform="translate(1520 820)"><path class="d-line" d="M0 -24 L10 14 L0 7 L-10 14Z"/><text x="0" y="-32" text-anchor="middle" class="d-north">N</text></g>
+    </svg></div>
 
   <main id="content" tabindex="-1">
     <section class="product-hero" aria-labelledby="site-title">

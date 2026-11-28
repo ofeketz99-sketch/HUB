@@ -161,7 +161,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .tali-page{--paper:#f5f6f4;--ink:#25353f;--muted:#6a7c87;--accent:#6cb8e6;--accent-strong:#3a7aa3;--edge:#d6e6f1;--card:rgba(255,255,255,.8);--heading:#284557;--body-ink:#3a4b55;--chip-bg:#ddf0fa;--chip-ink:#1f5675;--code-bg:#eef3f6;--focus:rgba(66,126,164,.45);--name-dot:#6cb8e6;--button-border:#7db4d3;--button-bg:linear-gradient(150deg,#a9d9f1 0%,#82c2e6 53%,#72b3dc 100%);--button-ink:#1c4b65;--button-shadow:0 14px 34px rgba(79,146,187,.22),inset 0 1px rgba(255,255,255,.55);--button-shadow-hover:0 22px 44px rgba(79,146,187,.3),inset 0 1px rgba(255,255,255,.55);--card-shadow:0 10px 30px rgba(79,130,165,.07)}
 .tali-icon{filter:drop-shadow(0 12px 24px rgba(72,139,183,.16))}
 .tali-waves{background:radial-gradient(ellipse 55% 60% at 50% 38%,#fefefd 0%,#f9faf8 60%,transparent 100%),#f5f6f4}
-.tali-waves svg{position:absolute;inset:-4%;width:108%;height:108%;opacity:.92;filter:saturate(.86);animation:waves-drift 28s ease-in-out infinite alternate}
+.tali-waves svg:not(.bg-decor){position:absolute;inset:-4%;width:108%;height:108%;opacity:.92;filter:saturate(.86);animation:waves-drift 28s ease-in-out infinite alternate}
 .tali-waves .wave{transform-box:fill-box;transform-origin:center;fill:var(--accent)}
 .tali-waves .wave-a{opacity:.22;animation:wave-a 14s ease-in-out infinite alternate}
 .tali-waves .wave-b{opacity:.11;animation:wave-b 18s ease-in-out infinite alternate}
@@ -177,9 +177,9 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .ronny-icon-wrap{padding:6px;border-radius:23%;background:linear-gradient(160deg,#4a5c4f,#34483d);box-shadow:0 12px 30px rgba(62,81,70,.18)}
 .ronny-icon-wrap img{border-radius:19%}
 .ronny-map{background:#f6f0e5}
-.ronny-map svg{position:absolute;width:110%;height:110%;inset:-5%;fill:none;stroke:#809181;stroke-width:2;opacity:.18}
+.ronny-map svg:not(.bg-decor){position:absolute;width:110%;height:110%;inset:-5%;fill:none;stroke:#809181;stroke-width:2;opacity:.18}
 .ronny-map .route{stroke:#476e56;stroke-width:6;stroke-dasharray:18 16;opacity:.7;animation:route-flow 30s linear infinite}
-.ronny-map circle{fill:#476e56;stroke:none}
+.ronny-map svg:not(.bg-decor) circle{fill:#476e56;stroke:none}
 @keyframes route-flow{to{stroke-dashoffset:-680}}
 
 .anav-page{--paper:#f3eee5;--ink:#282521;--muted:#7f786d;--accent:#865d42;--accent-strong:#6e4a33;--edge:#ddd5c9;--card:rgba(255,253,249,.92);--heading:#241f19;--body-ink:#4f4a42;--chip-bg:#efe0d2;--chip-ink:#865d42;--code-bg:#eae4db;--focus:rgba(134,93,66,.35);--name-dot:#241f19;--button-border:#252420;--button-bg:linear-gradient(135deg,#32312e,#171815);--button-ink:#fff9ed;--button-shadow:0 14px 34px rgba(40,37,33,.18),inset 0 1px rgba(255,255,255,.12);--button-shadow-hover:0 22px 44px rgba(40,37,33,.26),inset 0 1px rgba(255,255,255,.14);--card-shadow:0 8px 26px rgba(91,75,53,.07)}
@@ -190,7 +190,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .brand-dot{display:inline-block;width:.24em;height:.24em;margin:0 .09em;border-radius:50%;background:currentColor;vertical-align:.24em}
 .product-name .brand-dot{color:#241f19}
 .anav-graphs{background:#f3eee5}
-.anav-graphs svg{position:absolute;inset:-4%;width:108%;height:108%;overflow:visible;animation:graph-drift 24s ease-in-out infinite alternate}
+.anav-graphs svg:not(.bg-decor){position:absolute;inset:-4%;width:108%;height:108%;overflow:visible;animation:graph-drift 24s ease-in-out infinite alternate}
 .anav-graphs .chart-grid{fill:none;stroke:#d0c4b4;stroke-width:1;opacity:.26}
 .anav-graphs .chart{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .anav-graphs .chart-linear{stroke:#865d42;stroke-width:3;opacity:.28}
@@ -201,6 +201,50 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .anav-graphs .chart-points{fill:#865d42;opacity:.35}
 @keyframes graph-drift{from{transform:translate3d(-1.2%,.8%,0) scale(1.015)}to{transform:translate3d(1.3%,-1%,0) scale(1.035)}}
 @keyframes market-flow{to{stroke-dashoffset:-230}}
+
+/* ───────── Background symbols: a light themed layer over each product background ───────── */
+.bg-decor{position:absolute;inset:0;width:100%;height:100%;overflow:visible;direction:ltr;unicode-bidi:isolate;opacity:var(--decor-opacity,.5)}
+.bg-decor .d-line,.bg-decor .d-scribble{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bg-decor .thin{stroke-width:1.4}
+.bg-decor .d-dot{fill:currentColor;stroke:none}
+.bg-decor text{fill:currentColor;stroke:none}
+.bg-decor .d-math{font:italic 400 28px/1 Georgia,"Times New Roman",serif;letter-spacing:.01em}
+.bg-decor .d-math.big{font-size:72px}
+.bg-decor .sup{font-size:.68em}
+.decor-float{transform-box:fill-box;transform-origin:center;animation:decor-float 12s ease-in-out infinite alternate}
+.decor-float.slow{animation-duration:17s;animation-delay:-5s}
+@keyframes decor-float{from{transform:translateY(-5px) rotate(-.6deg)}to{transform:translateY(6px) rotate(.6deg)}}
+
+/* RONNY: contour domes, streams, trig point, viewpoint, antiquities, roads with route numbers, trail blaze */
+.ronny-decor{--decor-opacity:.62;color:#4b6a55}
+.ronny-decor .d-contour{color:#a38a5e}
+.ronny-decor .d-contour use{fill:none;stroke:currentColor;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.ronny-decor .d-contour text,.ronny-decor .d-symbol text{font:600 15px/1 var(--hub-font);letter-spacing:.02em}
+.ronny-decor .d-contour .d-symbol{color:#4b6a55}
+.ronny-decor .d-north{font-weight:800!important;font-size:17px!important}
+.ronny-decor .d-stream path{fill:none;stroke:#6f9fb5;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:18 7 3 7;opacity:.85}
+.ronny-decor .road-casing{fill:none;stroke:#b69a6a;stroke-width:9;stroke-linecap:round;opacity:.55}
+.ronny-decor .road-core{fill:none;stroke:#f6f0e5;stroke-width:4.5;stroke-linecap:round}
+.ronny-decor .d-shield rect{fill:#4b6a55;stroke:#f6f0e5;stroke-width:2.5}
+.ronny-decor .d-shield text{fill:#f6f0e5;font:800 17px/1 var(--hub-font)}
+.ronny-decor .blaze-frame{fill:#fbf8f1;stroke:#7c7466;stroke-width:1.6}
+.ronny-decor .blaze-mark{fill:#b9675a}
+
+/* Tali: notes with scribbled text, a checklist, linked notes, logic, a thought bubble */
+.tali-decor{--decor-opacity:.5;color:#3a7aa3}
+.tali-decor .d-card{fill:rgba(255,255,255,.55);stroke:currentColor;stroke-width:2}
+.tali-decor .d-scribble{stroke-width:1.8;opacity:.8}
+.tali-decor .d-node{fill:#f5f6f4;stroke:currentColor;stroke-width:2.2}
+
+/* A·NAV: formulas, coins, candles */
+.anav-decor{--decor-opacity:.42;color:#5e4a3a}
+.anav-decor .d-coin{fill:#f3eee5;stroke:#865d42;stroke-width:2.2}
+.anav-decor .d-cur{font:700 34px/1 var(--hub-font);fill:#865d42}
+.anav-decor .d-candles .up{fill:#59634d}
+.anav-decor .d-candles .down{fill:#f3eee5;stroke:#865d42;stroke-width:2}
+.anav-decor .d-candles .d-line{stroke:#5e4a3a;stroke-width:1.6}
+
+@media(max-width:620px){.bg-decor{opacity:calc(var(--decor-opacity,.5) * .7)}}
 
 /* ───────── Desktop vs phone ─────────
    Desktop: TALI is a Windows download, RONNY and A·NAV are links to their sites.
