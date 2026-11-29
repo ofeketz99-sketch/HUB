@@ -77,7 +77,7 @@
      }
    }, {rootMargin: '0px 0px -8% 0px', threshold: 0.08});
    document.querySelectorAll('main .section').forEach(section => {
-     section.querySelectorAll('.section-head, .about-card, .note, .calculator-card').forEach((el, i) => {
+     section.querySelectorAll('.section-head, .about-card, .demo-card, .note, .calculator-card').forEach((el, i) => {
        if (el.classList.contains('is-in')) return;
        el.classList.add('reveal');
        el.style.setProperty('--d', Math.min(i, 5) * 60 + 'ms');
@@ -86,7 +86,25 @@
    });
  }
 
- function init() { syncScroll(); setupReveal(); }
+ /* Demo videos: play only while visible; with reduced motion they stay paused with controls. */
+ let demoObserver;
+ function setupDemos() {
+   demoObserver?.disconnect();
+   const videos = [...document.querySelectorAll('main video.demo-video')];
+   if (!videos.length) return;
+   if (!motionOK()) { videos.forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }); return; }
+   if (!('IntersectionObserver' in window)) return;
+   demoObserver = new IntersectionObserver(entries => {
+     for (const entry of entries) {
+       const v = entry.target;
+       if (entry.isIntersecting) v.play()?.catch(() => { v.controls = true; });
+       else v.pause();
+     }
+   }, {threshold: 0.25});
+   videos.forEach(v => demoObserver.observe(v));
+ }
+
+ function init() { syncScroll(); setupReveal(); setupDemos(); }
  document.addEventListener('hub:pagechange', () => { placeIndicator(); init(); });
  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { readyIndicator(); init(); }, {once: true});
  else { readyIndicator(); init(); }

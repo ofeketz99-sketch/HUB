@@ -18,8 +18,8 @@
    if (value && !/^[a-z]+:/i.test(value)) el.setAttribute(attr,new URL(value,location.href).href);
  });
  function absolute(node,base) {
-   node.querySelectorAll('[href],[src]').forEach(el => {
-     for (const attr of ['href','src']) {
+   node.querySelectorAll('[href],[src],[poster]').forEach(el => {
+     for (const attr of ['href','src','poster']) {
        const value = el.getAttribute(attr);
        if (value && !value.startsWith('#')) el.setAttribute(attr,new URL(value,base).href);
      }
