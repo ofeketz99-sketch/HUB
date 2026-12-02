@@ -75,11 +75,11 @@ html:not(.hub-navigated) .product-hero .scroll-cue{animation:cue-in .8s .7s var(
 
 /* ───────── Buttons ───────── */
 .download-button{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:0 22px;border:1px solid var(--button-border);border-radius:var(--hub-radius);background:var(--button-bg);box-shadow:var(--button-shadow);color:var(--button-ink);font:600 18px/1.35 var(--hub-font);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .35s var(--ease-spring),box-shadow .35s ease,filter .25s ease}
-/* Light sweep: physical left/translateX so it crosses the button in RTL too. */
-.download-button::before{content:"";position:absolute;z-index:-1;top:-20%;bottom:-20%;left:-45%;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);transform:translateX(0) skewX(-18deg);transition:transform .85s var(--ease-out)}
+/* Hover: a deeper shade of the product colour fades in over the button (no light sweep). */
+.download-button::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--button-hover-bg);opacity:0;transition:opacity .35s ease}
 .download-button svg{width:22px;height:22px;flex:none;transition:transform .35s var(--ease-spring)}
 .download-button:hover{transform:translateY(-3px);box-shadow:var(--button-shadow-hover)}
-.download-button:hover::before{transform:translateX(420%) skewX(-18deg)}
+.download-button:hover::before{opacity:1}
 .download-button:hover svg{transform:translateY(2px)}
 .download-button[href^="http"]:not([href$=".exe"]):hover svg{transform:translate(2px,-2px)}
 .download-button:active{transform:translateY(0) scale(.975);transition-duration:.12s}
@@ -158,7 +158,7 @@ html.js-motion .reveal{opacity:0;transform:translateY(18px);transition:opacity .
 html.js-motion .reveal.is-in{opacity:1;transform:none}
 
 /* ───────── Product themes ───────── */
-.tali-page{--paper:#f5f6f4;--ink:#25353f;--muted:#6a7c87;--accent:#6cb8e6;--accent-strong:#3a7aa3;--edge:#d6e6f1;--card:rgba(255,255,255,.8);--heading:#284557;--body-ink:#3a4b55;--chip-bg:#ddf0fa;--chip-ink:#1f5675;--code-bg:#eef3f6;--focus:rgba(66,126,164,.45);--name-dot:#6cb8e6;--button-border:#7db4d3;--button-bg:linear-gradient(150deg,#a9d9f1 0%,#82c2e6 53%,#72b3dc 100%);--button-ink:#1c4b65;--button-shadow:0 14px 34px rgba(79,146,187,.22),inset 0 1px rgba(255,255,255,.55);--button-shadow-hover:0 22px 44px rgba(79,146,187,.3),inset 0 1px rgba(255,255,255,.55);--card-shadow:0 10px 30px rgba(79,130,165,.07)}
+.tali-page{--paper:#f5f6f4;--ink:#25353f;--muted:#6a7c87;--accent:#6cb8e6;--accent-strong:#3a7aa3;--edge:#d6e6f1;--card:rgba(255,255,255,.8);--heading:#284557;--body-ink:#3a4b55;--chip-bg:#ddf0fa;--chip-ink:#1f5675;--code-bg:#eef3f6;--focus:rgba(66,126,164,.45);--name-dot:#6cb8e6;--button-border:#7db4d3;--button-bg:linear-gradient(150deg,#a9d9f1 0%,#82c2e6 53%,#72b3dc 100%);--button-hover-bg:linear-gradient(150deg,#8fcdee 0%,#68b2df 53%,#5aa3d2 100%);--button-ink:#1c4b65;--button-shadow:0 14px 34px rgba(79,146,187,.22),inset 0 1px rgba(255,255,255,.55);--button-shadow-hover:0 22px 44px rgba(79,146,187,.3),inset 0 1px rgba(255,255,255,.55);--card-shadow:0 10px 30px rgba(79,130,165,.07)}
 .tali-icon{filter:drop-shadow(0 12px 24px rgba(72,139,183,.16))}
 .tali-waves{background:radial-gradient(ellipse 55% 60% at 50% 38%,#fefefd 0%,#f9faf8 60%,transparent 100%),#f5f6f4}
 .tali-waves svg:not(.bg-decor){position:absolute;inset:-4%;width:108%;height:108%;opacity:.92;filter:saturate(.86);animation:waves-drift 28s ease-in-out infinite alternate}
@@ -173,7 +173,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes wave-d{to{transform:translate3d(-4%,-2.8%,0) scale(1.04)}}
 @keyframes waves-drift{from{transform:translate3d(-.8%,-.5%,0) scale(1.01)}to{transform:translate3d(1.2%,.8%,0) scale(1.035)}}
 
-.ronny-page{--paper:#f6f0e5;--ink:#344036;--muted:#7b786c;--accent:#66866d;--accent-strong:#436a52;--edge:#e5dac7;--card:rgba(255,250,242,.92);--heading:#3e5146;--body-ink:#515c52;--chip-bg:#e2e8db;--chip-ink:#436a52;--code-bg:#eee8da;--focus:rgba(71,112,90,.4);--name-dot:#9fbbc1;--button-border:#55745e;--button-bg:linear-gradient(150deg,#77927b,#55745e);--button-ink:#fffdf8;--button-shadow:0 14px 34px rgba(68,81,70,.2),inset 0 1px rgba(255,255,255,.18);--button-shadow-hover:0 22px 44px rgba(68,81,70,.28),inset 0 1px rgba(255,255,255,.2);--card-shadow:0 8px 26px rgba(68,56,36,.08)}
+.ronny-page{--paper:#f6f0e5;--ink:#344036;--muted:#7b786c;--accent:#66866d;--accent-strong:#436a52;--edge:#e5dac7;--card:rgba(255,250,242,.92);--heading:#3e5146;--body-ink:#515c52;--chip-bg:#e2e8db;--chip-ink:#436a52;--code-bg:#eee8da;--focus:rgba(71,112,90,.4);--name-dot:#9fbbc1;--button-border:#55745e;--button-bg:linear-gradient(150deg,#77927b,#55745e);--button-hover-bg:linear-gradient(150deg,#5f8268,#3f6149);--button-ink:#fffdf8;--button-shadow:0 14px 34px rgba(68,81,70,.2),inset 0 1px rgba(255,255,255,.18);--button-shadow-hover:0 22px 44px rgba(68,81,70,.28),inset 0 1px rgba(255,255,255,.2);--card-shadow:0 8px 26px rgba(68,56,36,.08)}
 .ronny-icon-wrap{padding:0;border-radius:23%;background:none;filter:drop-shadow(0 16px 26px rgba(62,81,70,.2))}
 .ronny-icon-wrap img{border-radius:22%}
 .ronny-map{background:#f6f0e5}
@@ -182,7 +182,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 .ronny-map svg:not(.bg-decor) circle{fill:#476e56;stroke:none}
 @keyframes route-flow{to{stroke-dashoffset:-680}}
 
-.anav-page{--paper:#f3eee5;--ink:#282521;--muted:#7f786d;--accent:#865d42;--accent-strong:#6e4a33;--edge:#ddd5c9;--card:rgba(255,253,249,.92);--heading:#241f19;--body-ink:#4f4a42;--chip-bg:#efe0d2;--chip-ink:#865d42;--code-bg:#eae4db;--focus:rgba(134,93,66,.35);--name-dot:#241f19;--button-border:#252420;--button-bg:linear-gradient(135deg,#32312e,#171815);--button-ink:#fff9ed;--button-shadow:0 14px 34px rgba(40,37,33,.18),inset 0 1px rgba(255,255,255,.12);--button-shadow-hover:0 22px 44px rgba(40,37,33,.26),inset 0 1px rgba(255,255,255,.14);--card-shadow:0 8px 26px rgba(91,75,53,.07)}
+.anav-page{--paper:#f3eee5;--ink:#282521;--muted:#7f786d;--accent:#865d42;--accent-strong:#6e4a33;--edge:#ddd5c9;--card:rgba(255,253,249,.92);--heading:#241f19;--body-ink:#4f4a42;--chip-bg:#efe0d2;--chip-ink:#865d42;--code-bg:#eae4db;--focus:rgba(134,93,66,.35);--name-dot:#241f19;--button-border:#252420;--button-bg:linear-gradient(135deg,#32312e,#171815);--button-hover-bg:linear-gradient(135deg,#6a4a34,#2b2018);--button-ink:#fff9ed;--button-shadow:0 14px 34px rgba(40,37,33,.18),inset 0 1px rgba(255,255,255,.12);--button-shadow-hover:0 22px 44px rgba(40,37,33,.26),inset 0 1px rgba(255,255,255,.14);--card-shadow:0 8px 26px rgba(91,75,53,.07)}
 /* A·NAV identity: the same soft illustrated app icon used by the product site. */
 .anav-icon-wrap{padding:0;border-radius:23%;background:none;filter:drop-shadow(0 16px 26px rgba(21,18,15,.2))}
 .anav-icon-wrap img{border-radius:22%}
