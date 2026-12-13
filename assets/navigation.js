@@ -62,6 +62,7 @@
    return {main:main.cloneNode(true),bg:bg.cloneNode(true),title:doc.title,bodyClass:doc.body.className,
      theme:doc.querySelector('meta[name="theme-color"]')?.content,
      icon:icon?new URL(icon.getAttribute('href'),base).href:null,
+     iconType:icon?.getAttribute('type'),
      description:doc.querySelector('meta[name="description"]')?.content};
  }
  function load(url) {
@@ -86,6 +87,8 @@
    return cache.get(id);
  }
  function active(url) {
+   const isHome = key(urls.get(home)) === key(url);
+   if (isHome) home.setAttribute('aria-current','page'); else home.removeAttribute('aria-current');
    nav.querySelectorAll('a').forEach(a => {
      const selected = key(urls.get(a)) === key(url);
      a.classList.toggle('active',selected);
@@ -137,7 +140,13 @@
      contentAnimation?.cancel();contentAnimation=undefined;
      prepareIcons(nextMain);
      warmMedia(nextMain);
-     if (page.icon) document.querySelector('link[rel="icon"]')?.setAttribute('href',page.icon);
+     if (page.icon) {
+       const favicon = document.querySelector('link[rel="icon"]');
+       if (favicon) {
+         if (page.iconType) favicon.setAttribute('type',page.iconType); else favicon.removeAttribute('type');
+         favicon.href=page.icon;
+       }
+     }
      active(url);current=key(url);
      window.scrollTo({top:0,behavior:'instant'});
      if (animate && motion()) {

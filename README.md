@@ -1,12 +1,13 @@
 # HUB
 
-אתר ההורדות המשותף של TALI, RONNY, A·NAV ו־NOAM.
+אתר ההורדות המשותף של TALI, RONNY, A·NAV ו־NOAM. דף הבית מציג את סמל HUB בלבד לצד הניווט המשותף.
 
 האתר סטטי ומפורסם אוטומטית ל־GitHub Pages בכל push לענף `main`.
 
 ## מבנה
 
-- `/` — TALI
+- `/` — HUB (דף הבית)
+- `/tali/` — TALI
 - `/ronny/` — RONNY
 - `/a-nav/` — A.NAV
 - `/noam/` — NOAM, מחשבון שולחני ל־Windows
