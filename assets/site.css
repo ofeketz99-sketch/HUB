@@ -1,4 +1,4 @@
-/* HUB — shared stylesheet for TALI, RONNY and A·NAV.
+/* HUB — shared stylesheet for TALI, RONNY, A·NAV and NOAM.
    Geometry and motion are shared; each product only sets colour tokens (see "Product themes"). */
 
 /* ───────── Tokens ───────── */
@@ -38,7 +38,7 @@ p,li{text-wrap:pretty}
 html.is-scrolled .hub-header{box-shadow:0 10px 30px -18px color-mix(in srgb,var(--ink) 40%,transparent)}
 .hub-name{flex:none;font:800 16px/1 var(--hub-font);letter-spacing:.18em;text-decoration:none;color:var(--heading);transition:opacity .2s}
 .hub-name:hover{opacity:.7}
-.hub-tabs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:100%;padding:4px;border-radius:14px;background:color-mix(in srgb,var(--ink) 4.5%,transparent)}
+.hub-tabs{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-width:100%;padding:4px;border-radius:14px;background:color-mix(in srgb,var(--ink) 4.5%,transparent)}
 .hub-tabs a{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:90px;min-width:0;height:36px;padding:0 8px;border-radius:10px;font:700 13px/1 var(--hub-font);letter-spacing:.06em;white-space:nowrap;text-decoration:none;color:color-mix(in srgb,var(--ink) 62%,transparent);transition:color .25s ease,background-color .25s ease}
 .hub-tabs a:hover{color:var(--ink)}
 .hub-tabs a.active{color:var(--heading);background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06),0 4px 12px -4px rgba(0,0,0,.12)}
@@ -202,6 +202,20 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes graph-drift{from{transform:translate3d(-1.2%,.8%,0) scale(1.015)}to{transform:translate3d(1.3%,-1%,0) scale(1.035)}}
 @keyframes market-flow{to{stroke-dashoffset:-230}}
 
+.noam-page{--paper:#f0e2cf;--ink:#382b27;--muted:#806f61;--accent:#bf5147;--accent-strong:#934137;--edge:#dec5ad;--card:rgba(255,249,239,.88);--heading:#3d2d29;--body-ink:#574941;--chip-bg:#efddc7;--chip-ink:#76513e;--code-bg:#e8d2ba;--focus:rgba(191,81,71,.4);--name-dot:#c84e42;--button-border:#8e3f39;--button-bg:linear-gradient(145deg,#db6b59,#bd433d);--button-hover-bg:linear-gradient(145deg,#cc5849,#a93136);--button-ink:#fff8ed;--button-shadow:0 14px 34px rgba(113,54,44,.24),inset 0 1px rgba(255,255,255,.28);--button-shadow-hover:0 22px 44px rgba(113,54,44,.32),inset 0 1px rgba(255,255,255,.32);--card-shadow:0 10px 30px rgba(91,54,36,.1)}
+.noam-icon-wrap{padding:0;border-radius:24%;filter:drop-shadow(0 18px 26px rgba(63,43,33,.22))}
+.noam-icon-wrap img{border-radius:24%}
+.noam-desk{background:radial-gradient(ellipse 42% 52% at 50% 40%,#fff6e7 0%,#f3e4d0 68%,transparent 100%),radial-gradient(ellipse at 70% 85%,#e3c4a7,#f0e2cf 72%)}
+.noam-desk::after{content:"";position:absolute;inset:0;opacity:.15;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.noam-grid{position:absolute;inset:-2%;width:104%;height:104%;opacity:.75;animation:graph-drift 25s ease-in-out infinite alternate}
+.noam-keys text{fill:#654b40;font:700 53px/1 var(--hub-font)}
+.noam-keys text.dark-key{fill:#f8dec6}
+.noam-cord{fill:none;stroke:#856858;stroke-width:11;opacity:.22;stroke-linecap:round}
+.noam-led{fill:#37b872;opacity:.56;filter:drop-shadow(0 0 10px #21ab62)}
+.noam-source{font:600 14px/1.4 var(--hub-font);color:var(--accent-strong);text-decoration:none}
+.noam-source:hover{text-decoration:underline}
+.demo-image{display:block;width:100%;height:auto;background:#2a2421}
+
 /* ───────── Background illustrations: a light, hand-drawn layer over each product background ───────── */
 .bg-decor{position:absolute;inset:0;width:100%;height:100%;overflow:visible;direction:ltr;unicode-bidi:isolate;opacity:var(--decor-opacity,.6)}
 .bg-decor *{stroke-linecap:round;stroke-linejoin:round}
@@ -297,8 +311,8 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @media(max-width:620px){.bg-decor{opacity:calc(var(--decor-opacity,.6) * .7)}}
 
 /* ───────── Desktop vs phone ─────────
-   Desktop: TALI is a Windows download, RONNY and A·NAV are links to their sites.
-   Phone (narrow screen or touch-only): all three open as web apps, with "add to home screen". */
+   TALI, RONNY and A·NAV retain their existing web-app behaviour on phones.
+   NOAM is currently Windows-only, so its download remains visible on every screen. */
 .for-mobile{display:none!important}
 .add-home{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:0 18px;border:1px solid color-mix(in srgb,var(--button-border) 55%,transparent);border-radius:var(--hub-radius);background:color-mix(in srgb,var(--card) 80%,transparent);color:var(--accent-strong);font:600 16px/1.3 var(--hub-font);cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .2s var(--ease-spring),background-color .2s ease}
 .add-home svg{width:20px;height:20px;flex:none}
@@ -331,7 +345,7 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
  .hub-header{padding-inline:12px}
  .hub-name{font-size:15px;letter-spacing:.14em}
  .hub-tabs{padding:3px;gap:2px;border-radius:12px}
- .hub-tabs a{width:clamp(62px,20vw,82px);height:34px;font-size:12px;letter-spacing:.04em}
+  .hub-tabs a{width:clamp(48px,16vw,72px);height:34px;font-size:10.5px;letter-spacing:.025em;padding-inline:3px}
  .hub-tabs-indicator{top:3px;height:34px}
  .product-subtitle{font-size:16px}
  .section{width:min(100% - 32px,var(--hub-content))}

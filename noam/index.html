@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f0e2cf">
+  <meta name="description" content="NOAM — מחשבון שולחני ל־Windows בעיצוב רטרו תלת־ממדי, עם פריסת Num Pad ופונקציות מדעיות.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOAM — HUB">
+  <meta property="og:description" content="מחשבון רטרו ל־Windows עם Num Pad, תצוגת LED ירוקה ומצב מדעי נפתח.">
+  <meta property="og:image" content="../assets/demos/noam-demo.png">
+  <title>NOAM — HUB</title>
+  <link rel="icon" href="../assets/noam-icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/liquid-switch.css">
+  <script defer src="../assets/navigation.js"></script>
+  <script defer src="../assets/add-home.js"></script>
+  <script defer src="../assets/interactions.js"></script>
+  <script defer src="../assets/liquid-switch.js"></script>
+  <script defer src="../assets/latest-release.js"></script>
+</head>
+<body class="product-page noam-page">
+  <a class="skip-link" href="#content">דלג לתוכן</a>
+  <header class="hub-header">
+    <a class="hub-name" href="../">HUB</a>
+    <nav class="hub-tabs" aria-label="מעבר בין מוצרים">
+      <a href="../">TALI</a>
+      <a href="../ronny/">RONNY</a>
+      <a href="../a-nav/" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
+      <a class="active" href="./" aria-current="page">NOAM</a>
+    </nav>
+  </header>
+  <div class="brand-background noam-desk" aria-hidden="true">
+    <svg class="noam-grid" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs>
+        <pattern id="noam-paper-grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#9c785e" stroke-width="1"/></pattern>
+        <linearGradient id="noam-key" x2=".2" y2="1"><stop stop-color="#f6d8b1"/><stop offset="1" stop-color="#cf9f78"/></linearGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#noam-paper-grid)" opacity=".22"/>
+      <g class="noam-keys noam-left">
+        <g transform="translate(90 175) rotate(-12)"><rect x="7" y="9" width="125" height="105" rx="17" fill="#a7785b" opacity=".25"/><rect width="125" height="105" rx="17" fill="url(#noam-key)" stroke="#fff0d4" stroke-width="4"/><text x="63" y="70" text-anchor="middle">7</text></g>
+        <g transform="translate(240 345) rotate(13)"><rect x="7" y="9" width="96" height="92" rx="16" fill="#a7785b" opacity=".25"/><rect width="96" height="92" rx="16" fill="#4a3e42" stroke="#736165" stroke-width="4"/><text class="dark-key" x="48" y="61" text-anchor="middle">8</text></g>
+        <g transform="translate(68 670) rotate(9)"><rect x="7" y="9" width="110" height="90" rx="16" fill="#a7785b" opacity=".25"/><rect width="110" height="90" rx="16" fill="url(#noam-key)" stroke="#fff0d4" stroke-width="4"/><text x="55" y="62" text-anchor="middle">+</text></g>
+      </g>
+      <g class="noam-keys noam-right">
+        <g transform="translate(1330 145) rotate(10)"><rect x="7" y="9" width="112" height="100" rx="16" fill="#a7785b" opacity=".25"/><rect width="112" height="100" rx="16" fill="#4a3e42" stroke="#736165" stroke-width="4"/><text class="dark-key" x="56" y="69" text-anchor="middle">9</text></g>
+        <g transform="translate(1195 520) rotate(-10)"><rect x="7" y="9" width="130" height="110" rx="16" fill="#a7785b" opacity=".25"/><rect width="130" height="110" rx="16" fill="#cb4d42" stroke="#e57b63" stroke-width="4"/><text class="dark-key" x="65" y="73" text-anchor="middle">=</text></g>
+        <g transform="translate(1430 710) rotate(12)"><rect x="7" y="9" width="90" height="82" rx="15" fill="#a7785b" opacity=".25"/><rect width="90" height="82" rx="15" fill="url(#noam-key)" stroke="#fff0d4" stroke-width="4"/><text x="45" y="57" text-anchor="middle">π</text></g>
+      </g>
+      <path class="noam-cord" d="M-80 565C160 520 238 627 413 612M1250 61C1394 27 1524 112 1700 80"/>
+      <circle class="noam-led" cx="420" cy="610" r="7"/><circle class="noam-led" cx="1255" cy="60" r="7"/>
+    </svg>
+  </div>
+
+  <main id="content" tabindex="-1">
+    <section class="product-hero" aria-labelledby="site-title">
+      <div class="product-logo-slot"><span class="product-icon noam-icon-wrap"><img src="../assets/noam-icon.png" alt="" width="320" height="320"></span></div>
+      <h1 class="product-name" id="site-title" lang="en" dir="ltr">NOAM<span>.</span></h1>
+      <p class="product-subtitle">מחשבון שולחני ברוח רטרו · Noam</p>
+      <div class="download-action">
+        <a class="download-button" data-noam-download href="https://github.com/ofeketz99-sketch/NoamCalculator/releases/download/v1.0.0/Noam-Windows.zip" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 18v3h14v-3"/></svg><span>הורדה ל־Windows</span></a>
+        <p class="download-meta">גרסה <bdi dir="ltr" data-noam-version>1.0.0</bdi> · קובץ ZIP נייד</p>
+        <a class="noam-source" href="https://github.com/ofeketz99-sketch/NoamCalculator" rel="noopener">קוד המקור ב־GitHub ↗</a>
+      </div>
+      <a class="scroll-cue" href="#demo"><span class="cue-label"><span class="cue-down">לראות את המחשבון</span><span class="cue-up" aria-hidden="true">חזרה למעלה</span></span><span class="cue-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></a>
+    </section>
+
+    <section class="section demo" id="demo" aria-labelledby="demo-title">
+      <header class="section-head"><p class="eyebrow">הצצה</p><h2 id="demo-title">נראה כמו פעם. עובד כמו עכשיו.</h2></header>
+      <figure class="demo-card">
+        <div class="demo-bar" aria-hidden="true"><i></i><i></i><i></i><span lang="en" dir="ltr">NOAM / SCIENTIFIC MODE</span></div>
+        <img class="demo-image" src="../assets/demos/noam-demo.png" width="1074" height="880" alt="צילום מסך של מחשבון בצבע בז׳ עם תצוגת LED ירוקה, מקשי Num Pad ופאנל מדעי לצד המחשבון" loading="lazy">
+        <figcaption>גוף בז׳, מקשים בעלי עומק, תצוגת LED ירוקה ופאנל מדעי שנפתח לצד המקשים.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <header class="section-head"><p class="eyebrow">אודות</p><h2 id="about-title">מה זה <bdi>NOAM</bdi></h2></header>
+      <div class="about-card">
+        <p class="about-lead">מחשבון למחשב שמחזיר לשולחן העבודה את התחושה של מכונת חישוב וינטג׳, עם מקלדת נוחה לעבודה יומיומית וכלים מדעיים כשצריך יותר.</p>
+        <ul class="feature-list">
+          <li><strong>פריסת Num Pad:</strong> מקשי מספרים ומקשי פעולה במיקום מוכר.</li>
+          <li><strong>מקלדת מלאה:</strong> ספרות, פעולות, Enter, מחיקה ואיפוס.</li>
+          <li><strong>מצב מדעי נפתח:</strong> טריגונומטריה, לוגריתמים, חזקות, שורש ועצרת.</li>
+          <li><strong>מעלות או רדיאנים:</strong> מעבר מהיר בין שיטות מדידת זווית.</li>
+          <li><strong>חישוב ביטויים:</strong> סדר פעולות, סוגריים ואחוזים.</li>
+          <li><strong>אפליקציה ניידת:</strong> חילוץ ZIP והפעלה ב־Windows, ללא התקנה או חשבון.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section notes" id="notes" aria-labelledby="notes-title">
+      <header class="section-head"><p class="eyebrow">גרסאות</p><h2 id="notes-title">עדכון אחרון</h2></header>
+      <article class="note"><header><span class="ver">1.0.0</span><h3>המהדורה הראשונה למחשב</h3><time datetime="2026-12-13">13.12.2026</time></header><ul><li>מחשבון בסיסי במראה רטרו תלת־ממדי עם תצוגת LED ירוקה.</li><li>פאנל מדעי נפתח, תמיכה במקלדת ופעולות מתקדמות.</li><li>גרסת Windows ניידת להורדה מ־GitHub.</li></ul></article>
+    </section>
+  </main>
+</body>
+</html>
