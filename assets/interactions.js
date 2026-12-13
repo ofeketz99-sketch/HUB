@@ -75,12 +75,14 @@
      for (const entry of entries) {
        if (entry.isIntersecting) { entry.target.classList.add('is-in'); observer.unobserve(entry.target); }
      }
-   }, {rootMargin: '0px 0px -8% 0px', threshold: 0.08});
+   }, {rootMargin: '0px 0px 100px 0px', threshold: 0.01});
    document.querySelectorAll('main .section').forEach(section => {
      section.querySelectorAll('.section-head, .about-card, .demo-card, .note, .calculator-card').forEach((el, i) => {
        if (el.classList.contains('is-in')) return;
+       // Already visible or about to enter: don't hide it for an observer callback.
+       if (el.getBoundingClientRect().top < innerHeight + 60) { el.classList.add('is-in'); return; }
        el.classList.add('reveal');
-       el.style.setProperty('--d', Math.min(i, 5) * 60 + 'ms');
+       el.style.setProperty('--d', Math.min(i, 4) * 30 + 'ms');
        observer.observe(el);
      });
    });
@@ -92,18 +94,31 @@
    demoObserver?.disconnect();
    const videos = [...document.querySelectorAll('main video.demo-video')];
    if (!videos.length) return;
-   if (!motionOK()) { videos.forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }); return; }
-   if (!('IntersectionObserver' in window)) return;
+   videos.forEach(v => {
+     v.removeAttribute('autoplay');
+     v.preload = 'none';
+     // Keep the poster behind the video while its first frame is being buffered.
+     if (v.poster) v.style.backgroundImage = 'url(' + JSON.stringify(v.poster) + ')';
+   });
+   if (!motionOK() || !('IntersectionObserver' in window)) {
+     videos.forEach(v => { v.pause(); v.controls = true; });
+     return;
+   }
    demoObserver = new IntersectionObserver(entries => {
      for (const entry of entries) {
        const v = entry.target;
-       if (entry.isIntersecting) v.play()?.catch(() => { v.controls = true; });
-       else v.pause();
+       if (entry.isIntersecting && !document.hidden) {
+         v.play()?.catch(error => { if (v.isConnected && error.name !== 'AbortError') v.controls = true; });
+       } else v.pause();
      }
-   }, {threshold: 0.25});
+   }, {threshold: 0.2});
    videos.forEach(v => demoObserver.observe(v));
  }
 
+ document.addEventListener('visibilitychange', () => {
+   if (document.hidden) document.querySelectorAll('main video').forEach(v => v.pause());
+   else setupDemos();
+ });
  function init() { syncScroll(); setupReveal(); setupDemos(); }
  document.addEventListener('hub:pagechange', () => { placeIndicator(); init(); });
  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { readyIndicator(); init(); }, {once: true});

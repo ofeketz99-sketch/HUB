@@ -49,21 +49,24 @@
 (() => {
  const API = 'https://api.github.com/repos/ofeketz99-sketch/NoamCalculator/releases/latest';
  const DOWNLOAD = 'https://github.com/ofeketz99-sketch/NoamCalculator/releases/latest/download/Noam-Windows.zip';
- let sequence = 0;
+ let sequence = 0, knownVersion = '', checkedAt = 0, request;
  async function apply() {
    const link = document.querySelector('[data-noam-download]');
    const label = document.querySelector('[data-noam-version]');
    if (!link || !label) return;
    link.href = DOWNLOAD;
    const ticket = ++sequence;
-   label.textContent = 'אחרונה';
+   if (knownVersion) label.textContent = knownVersion;
+   if (knownVersion && Date.now() - checkedAt < 60000) return;
    try {
-     const response = await fetch(API, {cache: 'no-store', headers: {Accept: 'application/vnd.github+json'}});
+     request ||= fetch(API, {cache: 'no-store', headers: {Accept: 'application/vnd.github+json'}}).finally(() => { request = undefined; });
+     const response = (await request).clone();
      if (!response.ok) throw Error('release unavailable');
      const data = await response.json();
      const version = String(data.tag_name || '').replace(/^v/, '');
      const asset = (data.assets || []).find(a => a.name === 'Noam-Windows.zip' && a.size > 0);
      if (!/^\d+\.\d+\.\d+$/.test(version) || !asset || data.draft || data.prerelease) throw Error('unexpected release');
+     knownVersion = version; checkedAt = Date.now();
      if (ticket === sequence && label.isConnected) label.textContent = version;
    } catch { /* The stable link still works if the API is unavailable. */ }
  }

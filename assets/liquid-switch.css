@@ -70,3 +70,5 @@
 .hub-tabs.lq .hub-tabs-indicator{display:none!important}
 @media (max-width:760px){:root{--lq-radius:12px;--lq-item-radius:9px}}
 @media (max-width:1050px) and (min-width:761px){:root{--lq-item-radius:10px}}
+/* The HUB header already supplies the glass blur. Avoid a second backdrop capture inside it. */
+.hub-header .hub-tabs.lq-track:not(#lq_):not(#lq_){-webkit-backdrop-filter:none;backdrop-filter:none}
