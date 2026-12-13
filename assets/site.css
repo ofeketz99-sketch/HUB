@@ -203,8 +203,8 @@ html.js-motion .reveal.is-in{opacity:1;transform:none}
 @keyframes market-flow{to{stroke-dashoffset:-230}}
 
 .noam-page{--paper:#f0e2cf;--ink:#382b27;--muted:#806f61;--accent:#bf5147;--accent-strong:#934137;--edge:#dec5ad;--card:rgba(255,249,239,.88);--heading:#3d2d29;--body-ink:#574941;--chip-bg:#efddc7;--chip-ink:#76513e;--code-bg:#e8d2ba;--focus:rgba(191,81,71,.4);--name-dot:#c84e42;--button-border:#8e3f39;--button-bg:linear-gradient(145deg,#db6b59,#bd433d);--button-hover-bg:linear-gradient(145deg,#cc5849,#a93136);--button-ink:#fff8ed;--button-shadow:0 14px 34px rgba(113,54,44,.24),inset 0 1px rgba(255,255,255,.28);--button-shadow-hover:0 22px 44px rgba(113,54,44,.32),inset 0 1px rgba(255,255,255,.32);--card-shadow:0 10px 30px rgba(91,54,36,.1)}
-.noam-icon-wrap{padding:0;border-radius:24%;filter:drop-shadow(0 18px 26px rgba(63,43,33,.22))}
-.noam-icon-wrap img{border-radius:24%}
+.noam-icon-wrap{padding:0;border-radius:24%;filter:drop-shadow(0 18px 26px rgba(22,62,61,.22))}
+.noam-icon-wrap img{border-radius:0}
 .noam-desk{background:radial-gradient(ellipse 42% 52% at 50% 40%,#fff6e7 0%,#f3e4d0 68%,transparent 100%),radial-gradient(ellipse at 70% 85%,#e3c4a7,#f0e2cf 72%)}
 .noam-desk::after{content:"";position:absolute;inset:0;opacity:.15;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .noam-grid{position:absolute;inset:-2%;width:104%;height:104%;opacity:.75;animation:graph-drift 25s ease-in-out infinite alternate}
