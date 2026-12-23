@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#f9fbff">
-  <meta name="description" content="תוספים: כלים קטנים להורדה. JIMA, תוסף דפדפן לעריכת טקסטים וקישורים באתר.">
+  <meta name="description" content="תוספים: כלים קטנים. JIMA, תוסף דפדפן לעריכת טקסטים וקישורים באתר, ו־BILGER, תרגול לקראת מבחן המכשירים.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="תוספים — HUB">
-  <meta property="og:description" content="כלים קטנים להורדה: JIMA.">
+  <meta property="og:description" content="כלים קטנים: JIMA ו־BILGER.">
   <title>תוספים — HUB</title>
   <link rel="icon" href="../assets/hub-icon.png?v=2" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/site.css?v=20261223">
+  <link rel="stylesheet" href="../assets/site.css?v=20261224">
   <script defer src="../assets/navigation.js?v=20261223"></script>
   <script defer src="../assets/add-home.js?v=20261223"></script>
   <script defer src="../assets/interactions.js?v=20261223"></script>
@@ -34,7 +34,7 @@
   <div class="brand-background" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <main id="content" tabindex="-1">
-    <div class="page-head"><p class="eyebrow">תוספים</p><h1>כלים קטנים</h1><p class="sub">כלים שלא צריכים עמוד משלהם: הסבר קצר, הורדה והתקנה במקום אחד.</p></div>
+    <div class="page-head"><p class="eyebrow">תוספים</p><h1>כלים קטנים</h1><p class="sub">כלים שלא צריכים עמוד משלהם: הסבר קצר וקישור או הורדה במקום אחד.</p></div>
 
     <!-- כל תוסף הוא <article class="card addon"> אחד. להוספת תוסף מעתיקים את הכרטיס הזה. -->
     <article class="card addon" id="jima" aria-labelledby="jima-title">
@@ -63,6 +63,34 @@
           <li>באתר שלכם: קליק ימני ← עריכת הדף עם JimaViewer, או <code>Alt+Shift+E</code>.</li>
         </ol>
         <p>ב־Edge הכתובת היא <code>edge://extensions</code>, וב־Vivaldi <code>vivaldi://extensions</code>. לא מוחקים את התיקייה אחרי ההתקנה, כי הדפדפן טוען ממנה את התוסף.</p>
+      </div>
+    </article>
+
+    <article class="card addon" id="bilger" aria-labelledby="bilger-title">
+      <div>
+        <header class="addon-head"><img src="../assets/bilger-icon.png" width="60" height="60" alt=""><div><p class="eyebrow">אתר תרגול</p><h2 id="bilger-title"><bdi>BILGER</bdi></h2></div></header>
+        <p class="addon-lead about-lead">תרגול לקראת מבחן המכשירים: סימולטור של מכשירי הגשר ומאגר שאלות רספ"ן.</p>
+        <ul class="feature-list">
+          <li>15 תחנות בסימולטור, ובהן <bdi>GPS</bdi>, <bdi>AIS</bdi>, מכ"ם, מצפנים ורדיו</li>
+          <li>בכל תחנה: הסבר על הלחצנים, משימות ומבחן</li>
+          <li>178 שאלות רספ"ן עם תשובות, בתרגול אקראי או במבחן של 50 שאלות עם ציון</li>
+          <li>רשימת טעויות לתרגול חוזר, עם ייצוא וייבוא של ההתקדמות</li>
+        </ul>
+        <div class="addon-actions">
+          <a class="download-button" href="https://main--endearing-croquembouche-0e9a5f.netlify.app/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg><span>פתיחת הסימולטור</span></a>
+          <a class="btn-ghost" href="https://main--endearing-croquembouche-0e9a5f.netlify.app/raspan.html" rel="noopener">שאלות רספ"ן</a>
+          <a class="btn-ghost" href="https://github.com/ofeketz99-sketch/Bilger" rel="noopener">קוד המקור ב־GitHub</a>
+          <p class="download-meta">נפתח בדפדפן, בלי התקנה</p>
+        </div>
+      </div>
+      <div class="addon-steps">
+        <h3>איך מתחילים</h3>
+        <ol>
+          <li>פותחים את הסימולטור ובוחרים תחנה.</li>
+          <li>לומדים מה עושה כל לחצן ומבצעים את המשימות.</li>
+          <li>עונים על שאלות רספ"ן וחוזרים על הטעויות.</li>
+        </ol>
+        <p>ההתקדמות נשמרת בדפדפן של אותו מכשיר. בשאלות רספ"ן אפשר להעביר אותה למכשיר אחר עם "ייצא התקדמות" ו"ייבא התקדמות".</p>
       </div>
     </article>
   </main>

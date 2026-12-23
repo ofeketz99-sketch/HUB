@@ -173,6 +173,7 @@ code{padding:1px 6px;border-radius:4px;background:var(--hover);font-size:.9em;di
 
 /* ───────── Add-ons: small tools, one card each ───────── */
 .addon{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 28px;padding:20px}
+.card-icons{display:flex;flex:none;gap:10px}.card-icons img{width:60px;height:60px;object-fit:contain}
 .addon-head{display:flex;align-items:center;gap:14px}
 .addon-head img{width:60px;height:60px;object-fit:contain}
 .addon-head h2{font-size:21px}
