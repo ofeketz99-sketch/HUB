@@ -38,4 +38,4 @@
 
 - **מחשב:** TALI ו־NOAM הן אפליקציות עם כפתור הורדה ל־Windows. RONNY ו־A.NAV הם אתרים, ולכן יש להם כפתור ״פתיחה״ שמקשר לאתר.
 - **טלפון** (מסך עד 760px, או מסך מגע בלי עכבר): TALI, RONNY ו־A.NAV נפתחים כאפליקציות רשת, עם כפתור ״הוספה למסך הבית״. הכפתור פותח חלונית עם ההוראות לאייפון או לאנדרואיד ועם קישור לאפליקציה (`assets/add-home.js`). HUB לא יכול להתקין אתר אחר בעצמו, ולכן ההתקנה נעשית מתוך האפליקציה. ל־NOAM אין כרגע גרסת מובייל, וקישור ההורדה ל־Windows נשאר גלוי גם בטלפון.
-- הכתובות: Tali `https://taliwrite.netlify.app/app/`, RONNY `https://dev--ronnytripplanner.netlify.app/`, A.NAV `https://anavfin.netlify.app/`. כל כתובת מופיעה פעמיים בדף שלה (בכפתור הפתיחה וב־`data-app-url`).
+- הכתובות: Tali `https://taliwrite.netlify.app/app/`, RONNY `https://main--ronnytripplanner.netlify.app/`, A.NAV `https://anavfin.netlify.app/`. כל כתובת מופיעה פעמיים בדף שלה (בכפתור הפתיחה וב־`data-app-url`).
