@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f3eee5">
+  <meta name="theme-color" content="#f9fbff">
   <meta name="description" content="A·NAV — מחשבונים פיננסיים. אתר, ובטלפון אפליקציה במסך הבית.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="A·NAV — HUB">
@@ -12,58 +12,40 @@
   <link rel="icon" href="../assets/anav-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/liquid-switch.css">
-  <script defer src="../assets/navigation.js"></script>
-  <script defer src="../assets/add-home.js"></script>
-  <script defer src="../assets/interactions.js"></script>
-  <script defer src="../assets/liquid-switch.js"></script>
-  <script defer src="../assets/latest-release.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=20261223">
+  <script defer src="../assets/navigation.js?v=20261223"></script>
+  <script defer src="../assets/add-home.js?v=20261223"></script>
+  <script defer src="../assets/interactions.js?v=20261223"></script>
+  <script defer src="../assets/latest-release.js?v=20261223"></script>
 </head>
 <body class="product-page anav-page">
   <a class="skip-link" href="#content">דלג לתוכן</a>
   <header class="hub-header">
-    <a class="hub-name" href="../">HUB</a>
-    <nav class="hub-tabs" aria-label="מעבר בין מוצרים">
+    <a class="hub-name" href="../" aria-label="HUB, למסך הבית"><span class="brand-mark" aria-hidden="true">H</span><span><strong>HUB</strong><small>כל הכלים</small></span></a>
+    <nav class="hub-tabs" aria-label="מעבר בין כלים">
       <a href="../tali/">TALI</a>
       <a href="../ronny/">RONNY</a>
       <a class="active" href="./" aria-current="page" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
       <a href="../noam/">NOAM</a>
+      <a href="../addons/">תוספים</a>
     </nav>
   </header>
-  <div class="brand-background anav-graphs" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><g class="chart-grid"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g><path class="chart-area" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10 L1680 900 L-80 900 Z"/><path class="chart chart-linear" d="M-80 760 L1680 155"/><path class="chart chart-exponential" d="M-80 770 C260 760 520 700 720 610 C940 510 1090 340 1230 185 C1360 55 1490 20 1680 10"/><path class="chart chart-market" d="M-80 575 L80 540 L180 590 L310 480 L430 510 L540 390 L650 450 L770 325 L880 355 L980 245 L1090 300 L1215 170 L1335 210 L1460 105 L1680 135"/><path class="chart chart-decline" d="M-80 205 C260 260 490 340 680 410 C900 490 1120 565 1680 740"/><g class="chart-points"><circle cx="310" cy="480" r="6"/><circle cx="650" cy="450" r="6"/><circle cx="980" cy="245" r="6"/><circle cx="1335" cy="210" r="6"/><circle cx="1460" cy="105" r="6"/></g></svg>
-    <svg class="bg-decor anav-decor" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
-      <!-- formula pinned on a paper slip -->
-      <g transform="translate(345 215) scale(0.7) rotate(-4)"><g class="float-a"><rect class="wash" x="-142" y="-28" width="300" height="60" rx="6"/><rect class="slip" x="-150" y="-36" width="300" height="60" rx="6"/><circle class="pin" cy="-36" r="6"/><text class="hand" y="6" text-anchor="middle">FV = PV · (1 + r)<tspan class="sup" dy="-12">n</tspan></text></g></g>
-      <!-- handwritten formula -->
-      <g transform="translate(1190 112) scale(0.7)"><g class="float-b delay-1"><text class="hand" text-anchor="middle">PMT = P · r ∕ (1 − (1 + r)<tspan class="sup" dy="-12">−n</tspan><tspan dy="12">)</tspan></text></g></g>
-      <!-- coins -->
-      <g transform="translate(1360 300) scale(0.7)"><g class="float-a delay-2"><g transform="translate(46 34)"><circle class="coin" r="34"/><circle class="coin-ring" r="27"/><text class="cur" y="10" text-anchor="middle">$</text><path class="shine" d="M-21 -13 A25 25 0 0 1 -6 -24"/></g><circle class="coin" r="40"/><circle class="coin-ring" r="32"/><text class="cur" y="12" text-anchor="middle">₪</text><path class="shine" d="M-25 -16 A30 30 0 0 1 -8 -29"/></g></g>
-      <!-- crypto: bitcoin -->
-      <g transform="translate(1475 500) scale(0.7)"><g class="float-b delay-1"><circle class="coin btc" r="36"/><circle class="coin-ring btc-ring" r="29"/><g transform="rotate(12)"><text class="btc-b" y="11" text-anchor="middle">B</text><path class="btc-bars" d="M-4 -21 V-14 M4 -21 V-14 M-4 14 V21 M4 14 V21"/></g><path class="shine" d="M-23 -14 A27 27 0 0 1 -7 -26"/></g></g>
-      <!-- crypto: ethereum -->
-      <g transform="translate(590 105) scale(0.7)"><g class="float-a"><circle class="coin eth" r="34"/><circle class="coin-ring eth-ring" r="27"/><path class="eth-top" d="M0 -21 L13 2 L0 9 L-13 2Z"/><path class="eth-bottom" d="M0 12 L13 5 L0 23 L-13 5Z"/><path class="shine" d="M-21 -13 A25 25 0 0 1 -6 -24"/></g></g>
-      <!-- coin stack -->
-      <g transform="translate(300 668) scale(0.7)"><g class="float-b"><path class="coin" d="M-46 0 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><path class="coin" d="M-46 -14 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><path class="coin" d="M-46 -28 v12 a46 14 0 0 0 92 0 v-12 a46 14 0 0 0 -92 0Z"/><ellipse class="coin-ring" cy="-28" rx="34" ry="9"/><path class="shine" d="M-34 -32 Q-22 -38 -6 -38"/></g></g>
-      <!-- stock chart card -->
-      <g transform="translate(1210 730) scale(0.7)"><g class="float-a delay-1"><rect class="wash" x="-22" y="-112" width="240" height="172" rx="12"/><rect class="slip" x="-30" y="-120" width="240" height="172" rx="12"/><path class="ink thin" d="M-12 36 H192 M-12 36 V-104"/><path class="ink thin" d="M0 -22 V30 M30 -8 V24 M60 -40 V6 M90 -34 V-4 M120 -66 V-14 M150 -60 V-30 M180 -96 V-40"/><rect class="up" x="-8" y="-10" width="16" height="30" rx="2"/><rect class="down" x="22" y="0" width="16" height="14" rx="2"/><rect class="up" x="52" y="-30" width="16" height="28" rx="2"/><rect class="down" x="82" y="-24" width="16" height="12" rx="2"/><rect class="up" x="112" y="-55" width="16" height="35" rx="2"/><rect class="down" x="142" y="-50" width="16" height="12" rx="2"/><rect class="up" x="172" y="-85" width="16" height="40" rx="2"/></g></g>
-      <!-- calculator -->
-      <g transform="translate(205 455) scale(0.7) rotate(-8)"><g class="float-b delay-2"><rect class="wash" x="-40" y="-58" width="92" height="128" rx="14"/><rect class="calc" x="-46" y="-64" width="92" height="128" rx="14"/><rect class="screen" x="-34" y="-52" width="68" height="26" rx="4"/><text class="screen-text" x="28" y="-33" text-anchor="end">×1.05</text>
-        <rect class="key" x="-34" y="-16" width="20" height="14" rx="3"/><rect class="key" x="-10" y="-16" width="20" height="14" rx="3"/><rect class="key" x="14" y="-16" width="20" height="14" rx="3"/><rect class="key" x="-34" y="4" width="20" height="14" rx="3"/><rect class="key" x="-10" y="4" width="20" height="14" rx="3"/><rect class="key" x="14" y="4" width="20" height="14" rx="3"/><rect class="key" x="-34" y="24" width="20" height="14" rx="3"/><rect class="key" x="-10" y="24" width="20" height="14" rx="3"/><rect class="key" x="14" y="24" width="20" height="14" rx="3"/><rect class="key" x="-34" y="44" width="44" height="14" rx="3"/><rect class="key accent" x="14" y="44" width="20" height="14" rx="3"/></g></g>
-    </svg></div>
+  <div class="brand-background" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <main id="content" tabindex="-1">
     <section class="product-hero" aria-labelledby="site-title">
       <div class="product-logo-slot"><span class="product-icon anav-icon-wrap"><img src="../assets/anav-icon.png" alt="" fetchpriority="high" width="320" height="320"></span></div>
-      <h1 class="product-name anav-wordmark" id="site-title" lang="en" dir="ltr" aria-label="A.NAV">A<span class="brand-dot" aria-hidden="true"></span>NAV</h1>
-      <p class="product-subtitle">מחשבונים, השקעות ותקציב</p>
+      <div class="hero-text">
+        <p class="eyebrow">אתר</p>
+        <h1 class="product-name anav-wordmark" id="site-title" lang="en" dir="ltr" aria-label="A.NAV">A<span class="brand-dot" aria-hidden="true"></span>NAV</h1>
+        <p class="product-subtitle">מחשבונים, השקעות ותקציב</p>
+      </div>
       <div class="download-action">
         <a class="download-button" href="https://anavfin.netlify.app/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg><span>פתיחת A·NAV</span></a>
         <p class="download-meta for-desktop">אתר אינטרנט</p>
         <button type="button" class="add-home for-mobile" data-add-home="A·NAV" data-app-url="https://anavfin.netlify.app/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>הוספה למסך הבית</span></button>
       </div>
-      <a class="scroll-cue" href="#notes"><span class="cue-label"><span class="cue-down">באתר</span><span class="cue-up" aria-hidden="true">חזרה למעלה</span></span><span class="cue-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></a>
     </section>
 
     <section class="section demo" id="demo" aria-labelledby="demo-title">

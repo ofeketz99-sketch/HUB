@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f5f6f4">
+  <meta name="theme-color" content="#f9fbff">
   <meta name="description" content="Tali: אפליקציה ליצירה ועריכה של מסמכים ופתקים. הורדה ל־Windows, ובטלפון אפליקציית רשת.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tali — HUB">
@@ -12,51 +12,41 @@
   <link rel="icon" href="../assets/tali-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/liquid-switch.css">
-  <script defer src="../assets/navigation.js"></script>
-  <script defer src="../assets/add-home.js"></script>
-  <script defer src="../assets/interactions.js"></script>
-  <script defer src="../assets/liquid-switch.js"></script>
-  <script defer src="../assets/latest-release.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=20261223">
+  <script defer src="../assets/navigation.js?v=20261223"></script>
+  <script defer src="../assets/add-home.js?v=20261223"></script>
+  <script defer src="../assets/interactions.js?v=20261223"></script>
+  <script defer src="../assets/latest-release.js?v=20261223"></script>
 </head>
 <body class="product-page tali-page">
   <a class="skip-link" href="#content">דלג לתוכן</a>
   <header class="hub-header">
-    <a class="hub-name" href="../">HUB</a>
-    <nav class="hub-tabs" aria-label="מעבר בין מוצרים">
+    <a class="hub-name" href="../" aria-label="HUB, למסך הבית"><span class="brand-mark" aria-hidden="true">H</span><span><strong>HUB</strong><small>כל הכלים</small></span></a>
+    <nav class="hub-tabs" aria-label="מעבר בין כלים">
       <a class="active" href="./" aria-current="page">TALI</a>
       <a href="../ronny/">RONNY</a>
       <a href="../a-nav/" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
       <a href="../noam/">NOAM</a>
+      <a href="../addons/">תוספים</a>
     </nav>
   </header>
-  <div class="brand-background tali-waves" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" focusable="false"><g class="wave wave-a"><path d="M-180 160 C180 180 400 490 760 545 C1090 596 1270 280 1780 230 L1780 430 C1360 480 1110 790 720 700 C350 615 120 355 -180 390 Z"/></g><g class="wave wave-b"><path d="M-190 350 C180 335 415 700 760 725 C1080 748 1275 400 1785 300 L1785 520 C1370 605 1100 920 700 850 C330 785 100 520 -190 550 Z"/></g><g class="wave wave-c"><path d="M-210 430 C150 380 390 570 680 615 C990 662 1240 560 1785 90 L1785 270 C1330 650 1045 790 680 735 C320 680 115 535 -210 650 Z"/></g><g class="wave wave-d"><path d="M-180 520 C170 470 390 620 690 675 C1040 740 1310 600 1780 215 L1780 365 C1345 760 1010 875 650 810 C300 748 95 640 -180 725 Z"/></g></svg>
-    <svg class="bg-decor tali-decor" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
-      <!-- note with scribbles -->
-      <g transform="translate(330 235) scale(0.7) rotate(-6)"><g class="float-a"><path class="wash" d="M-102 -62 H118 V60 L90 88 H-102Z"/><path class="sticky" d="M-110 -70 H110 V52 L82 80 H-110Z"/><path class="sticky-fold" d="M110 52 H86 Q82 52 82 56 V80Z"/><path class="scribble" d="M-88 -34 q4 -6 8 0 t8 0 t8 0 t8 0 M-46 -34 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0 M8 -34 q4 -6 8 0 t8 0 M34 -34 q4 -6 8 0 t8 0 M62 -34 q4 -6 8 0 t8 0 M-88 -8 q4 -6 8 0 t8 0 t8 0 M-54 -8 q4 -6 8 0 t8 0 M-26 -8 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0 M24 -8 q4 -6 8 0 t8 0 t8 0 M-88 18 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0 M-38 18 q4 -6 8 0 t8 0 M-12 18 q4 -6 8 0 t8 0 M18 18 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0 M-88 44 q4 -6 8 0 t8 0 t8 0 M-52 44 q4 -6 8 0 t8 0 t8 0 t8 0 t8 0"/></g></g>
-      <!-- checklist card -->
-      <g transform="translate(1300 275) scale(0.7) rotate(4)"><g class="float-b delay-1"><rect class="wash" x="-88" y="-54" width="192" height="140" rx="10"/><rect class="paper" x="-96" y="-62" width="192" height="140" rx="10"/>
-        <g transform="translate(8 6)"><rect class="box" x="-90" y="-51" width="22" height="22" rx="5"/><path class="tick" d="M-85 -40 l6 6 l11 -13"/><rect class="box" x="-90" y="-11" width="22" height="22" rx="5"/><path class="tick" d="M-85 0 l6 6 l11 -13"/><rect class="box" x="-90" y="29" width="22" height="22" rx="5"/><path class="scribble" d="M-52 -40 q4 -5 8 0 t8 0 t8 0 t8 0 M-6 -40 q4 -5 8 0 t8 0 t8 0 M28 -40 q4 -5 8 0 t8 0 t8 0 M-52 0 q4 -5 8 0 t8 0 M-22 0 q4 -5 8 0 t8 0 M8 0 q4 -5 8 0 t8 0 t8 0 M44 0 q4 -5 8 0 t8 0 t8 0 M-52 40 q4 -5 8 0 t8 0 t8 0 t8 0 t8 0 M2 40 q4 -5 8 0 t8 0 t8 0 t8 0"/></g></g></g>
-      <!-- linked notes -->
-      <g transform="translate(1290 660) scale(0.7)"><g class="float-a delay-2"><path class="link" d="M0 0 L-80 -50 M0 0 L70 -60 M0 0 L90 40 M0 0 L-60 60 M0 0 L10 95 M-80 -50 L70 -60 M90 40 L10 95"/><circle class="node n1" r="15"/><circle class="node n2" cx="-80" cy="-50" r="10"/><circle class="node n3" cx="70" cy="-60" r="11"/><circle class="node n4" cx="90" cy="40" r="9"/><circle class="node n5" cx="-60" cy="60" r="10"/><circle class="node n2" cx="10" cy="95" r="8"/></g></g>
-      <!-- logic: decision → result -->
-      <g transform="translate(330 650) scale(0.7)"><g class="float-b"><path class="diamond" d="M0 -78 L40 -42 L0 -6 L-40 -42Z"/><path class="ink" d="M0 -6 V24 M-6 17 L0 25 L6 17"/><rect class="paper" x="-55" y="28" width="110" height="44" rx="9"/><path class="scribble" d="M-40 50 q4 -4 8 0 t8 0 t8 0 M-2 50 q4 -4 8 0 t8 0 t8 0"/><path class="ink" d="M40 -42 H78 M71 -48 L79 -42 L71 -36"/><text class="hand" x="90" y="-33">p ⇒ q</text></g></g>
-    </svg></div>
+  <div class="brand-background" aria-hidden="true"><i></i><i></i><i></i></div>
 
   <main id="content" tabindex="-1">
     <section class="product-hero" aria-labelledby="site-title">
       <div class="product-logo-slot"><img class="product-icon tali-icon" src="../assets/tali-logo.png" fetchpriority="high" width="320" height="320" alt=""></div>
-      <h1 class="product-name" id="site-title" lang="en" dir="ltr">Tali</h1>
-      <p class="product-subtitle">אפליקציית הערות אישית. אובסידיאן פוגש וורד.</p>
+      <div class="hero-text">
+        <p class="eyebrow">אפליקציה</p>
+        <h1 class="product-name" id="site-title" lang="en" dir="ltr">Tali</h1>
+        <p class="product-subtitle">אפליקציית הערות אישית. אובסידיאן פוגש וורד.</p>
+      </div>
       <div class="download-action">
         <a class="download-button for-desktop" data-tali-download href="https://github.com/ofeketz99-sketch/Tali/releases/download/v13.0/Tali-Setup-13.0.0.exe" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 18v3h14v-3"/></svg><span>הורדה ל־Windows</span></a>
         <p class="download-meta for-desktop">גרסה <bdi dir="ltr" data-tali-version>13.0</bdi></p>
         <a class="download-button for-mobile" href="https://taliwrite.netlify.app/app/" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg><span>פתיחת Tali</span></a>
         <button type="button" class="add-home for-mobile" data-add-home="Tali" data-app-url="https://taliwrite.netlify.app/app/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>הוספה למסך הבית</span></button>
       </div>
-      <a class="scroll-cue" href="#notes"><span class="cue-label"><span class="cue-down">עדכונים אחרונים</span><span class="cue-up" aria-hidden="true">חזרה למעלה</span></span><span class="cue-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></a>
     </section>
 
     <section class="section demo" id="demo" aria-labelledby="demo-title">

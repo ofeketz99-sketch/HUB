@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f9fbff">
+  <meta name="description" content="תוספים: כלים קטנים להורדה. JIMA, תוסף דפדפן לעריכת טקסטים וקישורים באתר.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="תוספים — HUB">
+  <meta property="og:description" content="כלים קטנים להורדה: JIMA.">
+  <title>תוספים — HUB</title>
+  <link rel="icon" href="../assets/hub-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=20261223">
+  <script defer src="../assets/navigation.js?v=20261223"></script>
+  <script defer src="../assets/add-home.js?v=20261223"></script>
+  <script defer src="../assets/interactions.js?v=20261223"></script>
+  <script defer src="../assets/latest-release.js?v=20261223"></script>
+</head>
+<body class="product-page addons-page">
+  <a class="skip-link" href="#content">דלג לתוכן</a>
+  <header class="hub-header">
+    <a class="hub-name" href="../" aria-label="HUB, למסך הבית"><span class="brand-mark" aria-hidden="true">H</span><span><strong>HUB</strong><small>כל הכלים</small></span></a>
+    <nav class="hub-tabs" aria-label="מעבר בין כלים">
+      <a href="../tali/">TALI</a>
+      <a href="../ronny/">RONNY</a>
+      <a href="../a-nav/" aria-label="A.NAV">A<span class="tab-dot" aria-hidden="true"></span>NAV</a>
+      <a href="../noam/">NOAM</a>
+      <a class="active" href="./" aria-current="page">תוספים</a>
+    </nav>
+  </header>
+  <div class="brand-background" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <main id="content" tabindex="-1">
+    <div class="page-head"><p class="eyebrow">תוספים</p><h1>כלים קטנים</h1><p class="sub">כלים שלא צריכים עמוד משלהם: הסבר קצר, הורדה והתקנה במקום אחד.</p></div>
+
+    <!-- כל תוסף הוא <article class="card addon"> אחד. להוספת תוסף מעתיקים את הכרטיס הזה. -->
+    <article class="card addon" id="jima" aria-labelledby="jima-title">
+      <div>
+        <header class="addon-head"><img src="../assets/jima-icon.png" width="60" height="60" alt=""><div><p class="eyebrow">תוסף לדפדפן</p><h2 id="jima-title"><bdi>JIMA</bdi></h2></div></header>
+        <p class="addon-lead about-lead">עורכים טקסטים וקישורים ישר על גבי האתר שלכם, והשינוי נשמר בקוד המקור ב־GitHub.</p>
+        <ul class="feature-list">
+          <li>לוחצים על טקסט בדף, כותבים נוסח חדש ורואים אותו מיד</li>
+          <li>JIMA מאתר לבד את המקום המתאים בקוד</li>
+          <li>שומרים ישירות לאתר, או שולחים לבדיקה כ־Pull Request</li>
+          <li>פועל רק בדף שבו מפעילים אותו, בלי גישה קבועה לכל האתרים</li>
+        </ul>
+        <div class="addon-actions">
+          <a class="download-button" href="../assets/downloads/JimaViewer-0.2.0.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 18v3h14v-3"/></svg><span>הורדת JIMA</span></a>
+          <a class="btn-ghost" href="https://github.com/ofeketz99-sketch/Jima" rel="noopener">קוד המקור ב־GitHub</a>
+          <p class="download-meta">גרסה <bdi dir="ltr">0.2.0</bdi> · קובץ ZIP · למחשב, ב־Chrome, ב־Edge וב־Vivaldi</p>
+        </div>
+      </div>
+      <div class="addon-steps">
+        <h3>התקנה</h3>
+        <ol>
+          <li>מורידים את הקובץ ומחלצים אותו לתיקייה קבועה.</li>
+          <li>פותחים בדפדפן את <code>chrome://extensions</code> ומפעילים <bdi>Developer mode</bdi>.</li>
+          <li>לוחצים <bdi>Load unpacked</bdi> ובוחרים את התיקייה <code>JimaViewer</code>.</li>
+          <li>לוחצים על הסמל של JIMA ← התחברות ל־GitHub.</li>
+          <li>באתר שלכם: קליק ימני ← עריכת הדף עם JimaViewer, או <code>Alt+Shift+E</code>.</li>
+        </ol>
+        <p>ב־Edge הכתובת היא <code>edge://extensions</code>, וב־Vivaldi <code>vivaldi://extensions</code>. לא מוחקים את התיקייה אחרי ההתקנה, כי הדפדפן טוען ממנה את התוסף.</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

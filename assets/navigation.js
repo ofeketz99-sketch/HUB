@@ -123,7 +123,7 @@
      // Keep the outgoing background's inherited colours when the body theme changes.
      if (animate) {
        const style=getComputedStyle(oldBg);
-       for (const token of ['--accent','--ink','--paper','--heading','--accent-strong']) oldBg.style.setProperty(token,style.getPropertyValue(token));
+       for (const token of ['--accent','--aurora']) oldBg.style.setProperty(token,style.getPropertyValue(token));
        oldBg.classList.add('hub-outgoing');
        outgoingBackground=oldBg;
      }
@@ -177,6 +177,14 @@
    });
    a.addEventListener('pointerenter',()=>load(url).catch(()=>{}),{passive:true});
    a.addEventListener('focus',()=>load(url).catch(()=>{}));
+ });
+ // Cards that lead to another HUB page change it the same way as the tabs.
+ document.addEventListener('click',event => {
+   const a=event.target.closest?.('main a[href]');
+   if(!a || a.hasAttribute('download') || a.target || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)return;
+   const url=new URL(a.href);
+   if(url.hash || ![...urls.values()].some(u=>key(u)===key(url)))return;
+   event.preventDefault();go(url,true);
  });
  addEventListener('popstate',()=>{
    const url=new URL(location.href);
